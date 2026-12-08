@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JUP — TailSize trade plan</title><style>
+  :root { --bg:#0b1020; --card:#141a2e; --line:#26304f; --txt:#e8ecf6; --dim:#9aa7c7; --ok:#3ecf8e; --warn:#f5b544; --fail:#f45d6a; --blue:#6ea8fe; }
+  * { box-sizing:border-box; } body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--txt); }
+  main { max-width:1020px; margin:0 auto; padding:28px 20px 48px; } a { color:var(--blue); }
+  h1 { font-size:26px; margin:0 0 6px; } h2 { font-size:19px; margin:26px 0 8px; }
+  .sub { color:var(--dim); font-size:14px; line-height:1.55; }
+  table { width:100%; border-collapse:collapse; margin-top:12px; font-size:14px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { color:var(--dim); font-weight:600; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin-top:16px; line-height:1.65; }
+  .big { font-size:20px; font-weight:800; }
+  .pos { color:var(--ok); } .neg { color:var(--fail); } .mid { color:var(--warn); }
+  .foot { color:var(--dim); font-size:12.5px; margin-top:26px; line-height:1.6; }
+  .tag { font-size:11px; border:1px solid var(--line); border-radius:20px; padding:1px 8px; color:var(--dim); }
+</style></head>
+<body><main>
+<p><a href="../index.html">← back to all plans</a></p>
+<h1>Jupiter (JUP)</h1>
+<p class="sub">Safety <b>66/100</b> — MIXED PROFILE — material risks flagged below; deeper manual review warranted.<br>
+Price: $0.2014 (24h -5.0%, 30d -16.0%) · Market cap: $668,588,816 · 24h volume: $38,158,838<br>
+90d volatility: 110% annualised · 90d max drawdown: -49.5% · Top-10 accounts hold 64.7% of supply</p>
+
+<h2>Position size — portfolio $10,000, risk 1.00%</h2>
+
+<div class="card"><span class="big">$436</span> (4.4% of portfolio) ≈ 2,165 tokens<br>
+Stop $0.1783 (−11.5%) · max loss at stop $50 · binding constraint: <b>volatility rule × haircut</b></div>
+<table><thead><tr><th>Step</th><th>How</th><th>Value</th></tr></thead><tbody><tr><td>Daily volatility</td><td>annualised 109.5% / √365</td><td>5.7%</td></tr>
+<tr><td>Stop distance</td><td>2 × daily volatility, floored at 2%, capped at 60%</td><td>11.5%</td></tr>
+<tr><td>Risk budget</td><td>portfolio $10,000 × 1.00% risk</td><td>$100</td></tr>
+<tr><td>Raw size (volatility rule)</td><td>risk budget / stop distance</td><td>$871.99</td></tr>
+<tr><td>Checklist haircut</td><td>safety 50–69 — half size</td><td>$436</td></tr>
+<tr><td>Liquidity cap</td><td>1% of 24h volume $38,158,838 — you should be able to exit inside a day without being the market</td><td>$381,588</td></tr>
+<tr><td>Portfolio cap</td><td>never more than 25% of the portfolio in a single long-tail token</td><td>$2,500</td></tr></tbody></table>
+
+<h2>Backtest — fixed rules, 91 daily closes (2026-09-09 → 2026-12-08)</h2>
+
+<table><thead><tr><th>Metric</th><th>Strategy</th><th>Buy &amp; hold</th></tr></thead><tbody>
+<tr><td>Total return</td><td class="neg"><b>-9.5%</b></td><td class="neg">-40.5%</td></tr>
+<tr><td>Max drawdown</td><td>-14.6%</td><td>-49.5%</td></tr>
+<tr><td>End equity (start $10,000)</td><td>$9,050</td><td>$5,949</td></tr>
+<tr><td>Closed trades</td><td>1 (1 buys)</td><td>—</td></tr>
+<tr><td>Win rate</td><td>0%</td><td>—</td></tr>
+<tr><td>Time in market</td><td>26%</td><td>100%</td></tr>
+<tr><td>Fees paid</td><td>$26.93</td><td>—</td></tr>
+<tr><td>Slippage (modelled)</td><td>$32.31</td><td>—</td></tr>
+</tbody></table>
+
+<svg viewBox="0 0 960 260" width="100%" role="img" aria-label="Equity curve: strategy vs buy and hold" style="background:#0e1428;border:1px solid var(--line);border-radius:10px"><polyline fill="none" stroke="#5c6a8c" stroke-width="2" points="4.0,196.6 14.6,200.7 25.2,181.1 35.7,181.4 46.3,197.8 56.9,183.2 67.5,212.6 78.0,218.9 88.6,189.8 99.2,154.3 109.8,133.1 120.4,123.7 130.9,114.0 141.5,106.4 152.1,122.6 162.7,108.5 173.2,55.1 183.8,61.2 194.4,26.7 205.0,80.1 215.6,73.9 226.1,73.4 236.7,79.8 247.3,93.0 257.9,74.7 268.4,65.5 279.0,49.5 289.6,44.7 300.2,39.2 310.8,62.7 321.3,17.3 331.9,39.2 342.5,29.0 353.1,65.4 363.6,71.1 374.2,83.7 384.8,94.5 395.4,102.5 406.0,120.9 416.5,124.8 427.1,117.6 437.7,90.8 448.3,75.0 458.8,96.5 469.4,115.1 480.0,127.0 490.6,130.9 501.2,139.5 511.7,135.9 522.3,130.8 532.9,169.4 543.5,161.6 554.0,162.6 564.6,164.7 575.2,181.4 585.8,171.5 596.4,155.1 606.9,183.9 617.5,179.5 628.1,183.8 638.7,195.7 649.2,166.8 659.8,172.5 670.4,166.8 681.0,154.7 691.6,156.2 702.1,180.1 712.7,151.4 723.3,181.0 733.9,163.0 744.4,167.9 755.0,171.9 765.6,198.4 776.2,212.8 786.8,205.6 797.3,191.5 807.9,205.1 818.5,202.5 829.1,189.3 839.6,175.9 850.2,188.3 860.8,176.7 871.4,173.9 882.0,185.4 892.5,192.0 903.1,185.2 913.7,239.5 924.3,247.3 934.8,222.3 945.4,233.9 956.0,232.7"/><polyline fill="none" stroke="#6ea8fe" stroke-width="2" points="4.0,62.7 14.6,62.7 25.2,62.7 35.7,62.7 46.3,62.7 56.9,62.7 67.5,62.7 78.0,62.7 88.6,62.7 99.2,62.7 109.8,62.7 120.4,62.7 130.9,62.7 141.5,62.7 152.1,62.7 162.7,62.7 173.2,62.7 183.8,62.7 194.4,62.7 205.0,62.7 215.6,62.7 226.1,62.7 236.7,62.7 247.3,62.7 257.9,62.7 268.4,62.7 279.0,62.7 289.6,62.7 300.2,62.7 310.8,64.0 321.3,37.6 331.9,50.4 342.5,44.5 353.1,65.6 363.6,68.9 374.2,76.3 384.8,82.6 395.4,87.2 406.0,97.9 416.5,100.1 427.1,96.0 437.7,80.4 448.3,71.2 458.8,83.7 469.4,94.5 480.0,102.6 490.6,102.6 501.2,102.6 511.7,102.6 522.3,102.6 532.9,102.6 543.5,102.6 554.0,102.6 564.6,102.6 575.2,102.6 585.8,102.6 596.4,102.6 606.9,102.6 617.5,102.6 628.1,102.6 638.7,102.6 649.2,102.6 659.8,102.6 670.4,102.6 681.0,102.6 691.6,102.6 702.1,102.6 712.7,102.6 723.3,102.6 733.9,102.6 744.4,102.6 755.0,102.6 765.6,102.6 776.2,102.6 786.8,102.6 797.3,102.6 807.9,102.6 818.5,102.6 829.1,102.6 839.6,102.6 850.2,102.6 860.8,102.6 871.4,102.6 882.0,102.6 892.5,102.6 903.1,102.6 913.7,102.6 924.3,102.6 934.8,102.6 945.4,102.6 956.0,102.6"/></svg>
+<p class="sub"><span style="color:var(--blue)">—</span> strategy equity &nbsp; <span style="color:#5c6a8c">—</span> buy &amp; hold, both starting at $10,000 on 2026-09-09. Costs included in the strategy line only.</p>
+<h2>Trade log</h2><table><thead><tr><th>Side</th><th>Day</th><th>Price</th><th>Notional</th><th>Cost</th><th>Detail</th></tr></thead><tbody><tr><td>BUY</td><td>2026-10-08</td><td>$0.3381</td><td>$5,847</td><td>$32.16</td><td>vol-target entry, 58% of equity</td></tr>
+<tr><td>SELL</td><td>2026-10-24</td><td>$0.2863</td><td>$4,924</td><td>$27.08</td><td>hard stop (−15% from entry) · PnL <span class="neg">$-950.08</span> (-16.3%)</td></tr></tbody></table>
+
+<h2>Safety checklist (forked due-diligence engine)</h2>
+<table><thead><tr><th>Check</th><th>Section</th><th>Status</th><th>Detail</th></tr></thead><tbody><tr><td>Market capitalisation</td><td>Market &amp; liquidity</td><td class="mid">WARN</td><td>$100M–$1B — mid-cap, thinner books.</td></tr>
+<tr><td>24h volume / market cap</td><td>Market &amp; liquidity</td><td class="pos">PASS</td><td>5.71% daily turnover (pass ≥ 5%, warn ≥ 1%).</td></tr>
+<tr><td>Listed markets (tickers)</td><td>Market &amp; liquidity</td><td class="pos">PASS</td><td>Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).</td></tr>
+<tr><td>Annualised volatility (90d)</td><td>Price behaviour</td><td class="mid">WARN</td><td>110% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).</td></tr>
+<tr><td>Max drawdown (90d)</td><td>Price behaviour</td><td class="mid">WARN</td><td>-49.5% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).</td></tr>
+<tr><td>30d price change</td><td>Price behaviour</td><td class="">INFO</td><td>-16.0% over 30 days (informational, not scored as good/bad).</td></tr>
+<tr><td>Top-10 accounts share of supply</td><td>Holder concentration</td><td class="neg">FAIL</td><td>64.7% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.</td></tr>
+<tr><td>Largest account share</td><td>Holder concentration</td><td class="mid">WARN</td><td>24.8% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.</td></tr>
+<tr><td>Mint authority</td><td>Mint &amp; freeze safety</td><td class="pos">PASS</td><td>Renounced — no one can mint new supply.</td></tr>
+<tr><td>Freeze authority</td><td>Mint &amp; freeze safety</td><td class="pos">PASS</td><td>Renounced — holders cannot be frozen out of their tokens.</td></tr>
+<tr><td>CoinGecko watchlist users</td><td>Community interest</td><td class="pos">PASS</td><td>139,021 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).</td></tr>
+<tr><td>CoinGecko sentiment votes (up)</td><td>Community interest</td><td class="">INFO</td><td>75% of CoinGecko votes are positive (informational — vote counts can be small).</td></tr></tbody></table>
+<div class="card"><b>Sources</b><ul><li>CoinGecko coin profile: https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana?localization=false&amp;tickers=true&amp;market_data=true&amp;community_data=true&amp;developer_data=true&amp;sparkline=false — fetched 2026-12-08T07:11:47.782Z</li>
+<li>CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&amp;days=90 — fetched 2026-12-08T07:11:48.272Z</li>
+<li>Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-08T07:11:49.053Z</li>
+<li>CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/top_holders — fetched 2026-12-08T07:12:03.016Z</li>
+<li>CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&amp;days=90 — fetched 2026-12-08T07:11:48.272Z (disk cache)</li></ul></div>
+<p class="foot">The backtest is a rules check, not a promise: one fixed strategy, one 90-day window, decisions and fills at the daily close. Costs modelled at 0.25% fee + 0.30% slippage per side; real long-tail execution can be worse. Data provided by <a href="https://www.coingecko.com">CoinGecko</a> API and Solana mainnet RPC. A research and risk-planning aid, not investment advice.</p>
+</main></body></html>

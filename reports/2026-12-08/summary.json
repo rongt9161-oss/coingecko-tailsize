@@ -1,0 +1,3988 @@
+{
+  "kind": "tailsize-run",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:12:53.492Z",
+  "plans": [
+    {
+      "kind": "trade-plan",
+      "generatedAt": "2026-12-08T07:11:46.222Z",
+      "subject": {
+        "id": "bonk",
+        "name": "Bonk",
+        "symbol": "BONK",
+        "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+      },
+      "params": {
+        "portfolioUsd": 10000,
+        "riskPct": 0.01
+      },
+      "safety": {
+        "score": 79,
+        "scoreOutOf": 100,
+        "safetyPct": 79,
+        "verdict": "LOWER RISK PROFILE — passes most checks; still verify the flagged items yourself.",
+        "breakdown": {
+          "Market & liquidity": 25,
+          "Price behaviour": 10,
+          "Holder concentration": 18.8,
+          "Mint & freeze safety": 15,
+          "Community interest": 10
+        },
+        "weights": {
+          "Market & liquidity": 30,
+          "Price behaviour": 20,
+          "Holder concentration": 25,
+          "Mint & freeze safety": 15,
+          "Community interest": 10
+        }
+      },
+      "facts": {
+        "priceUsd": 0.00000194,
+        "volatility90d": 0.9584579504338192,
+        "maxDrawdown90d": -0.5607574987740314,
+        "volume24hUsd": 20146392,
+        "marketCapUsd": 170721901,
+        "change24hPct": -0.21643,
+        "change30dPct": -30.18904,
+        "athChangePct": -96.66928,
+        "marketCapRank": 155
+      },
+      "holderShares": {
+        "top1Share": 0.10395099999999999,
+        "top10Share": 0.41051099999999996,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 5,
+        "supplyRaw": "8799426217692759527",
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "warn",
+          "value": 170721901,
+          "detail": "$100M–$1B — mid-cap, thinner books.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 0.11800707397230775,
+          "detail": "11.80% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 100,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Annualised volatility (90d)",
+          "section": "Price behaviour",
+          "status": "warn",
+          "value": 0.9584579504338192,
+          "detail": "96% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "Max drawdown (90d)",
+          "section": "Price behaviour",
+          "status": "warn",
+          "value": -0.5607574987740314,
+          "detail": "-56.1% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "30d price change",
+          "section": "Price behaviour",
+          "status": "info",
+          "value": -30.18904,
+          "detail": "-30.2% over 30 days (informational, not scored as good/bad).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "warn",
+          "value": 0.41051099999999996,
+          "detail": "41.1% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.10395099999999999,
+          "detail": "10.4% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — no one can mint new supply.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — holders cannot be frozen out of their tokens.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "pass",
+          "value": 209893,
+          "detail": "209,893 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sizer": {
+        "params": {
+          "portfolioUsd": 10000,
+          "riskPct": 0.01
+        },
+        "inputs": {
+          "priceUsd": 0.00000194,
+          "volatility90d": 0.9584579504338192,
+          "volume24hUsd": 20146392,
+          "marketCapUsd": 170721901,
+          "safetyPct": 79
+        },
+        "steps": [
+          {
+            "label": "Daily volatility",
+            "detail": "annualised 95.8% / √365",
+            "value": 0.05016798200538463,
+            "format": "pct"
+          },
+          {
+            "label": "Stop distance",
+            "detail": "2 × daily volatility, floored at 2%, capped at 60%",
+            "value": 0.10033596401076926,
+            "format": "pct"
+          },
+          {
+            "label": "Risk budget",
+            "detail": "portfolio $10,000 × 1.00% risk",
+            "value": 100,
+            "format": "usd"
+          },
+          {
+            "label": "Raw size (volatility rule)",
+            "detail": "risk budget / stop distance",
+            "value": 996.6516092800663,
+            "format": "usd"
+          },
+          {
+            "label": "Checklist haircut",
+            "detail": "safety ≥ 70 — full size",
+            "value": 996.6516092800663,
+            "format": "usd"
+          },
+          {
+            "label": "Liquidity cap",
+            "detail": "1% of 24h volume $20,146,392 — you should be able to exit inside a day without being the market",
+            "value": 201463.92,
+            "format": "usd"
+          },
+          {
+            "label": "Portfolio cap",
+            "detail": "never more than 25% of the portfolio in a single long-tail token",
+            "value": 2500,
+            "format": "usd"
+          }
+        ],
+        "caps": [
+          {
+            "name": "volatility rule × haircut",
+            "value": 996.6516092800663
+          },
+          {
+            "name": "liquidity cap (1% of 24h volume)",
+            "value": 201463.92
+          },
+          {
+            "name": "portfolio cap (25% in one name)",
+            "value": 2500
+          }
+        ],
+        "bindingCap": "volatility rule × haircut",
+        "haircut": {
+          "minSafety": 70,
+          "factor": 1,
+          "label": "safety ≥ 70 — full size"
+        },
+        "result": {
+          "sizeUsd": 996.6516092800663,
+          "tokens": 513737942.9278692,
+          "stopPrice": 0.0000017453482298191077,
+          "stopFrac": 0.10033596401076926,
+          "maxLossAtStop": 100,
+          "sizeShareOfPortfolio": 0.09966516092800663,
+          "sizeShareOfVolume24h": 0.000049470476365200594
+        }
+      },
+      "backtest": {
+        "params": {
+          "startEquity": 10000,
+          "emaFast": 10,
+          "emaSlow": 30,
+          "volWindow": 20,
+          "targetVol": 0.6,
+          "minVol": 0.2,
+          "stopLoss": 0.15,
+          "feeRate": 0.0025,
+          "slippageRate": 0.003
+        },
+        "window": {
+          "from": "2026-10-08",
+          "to": "2026-12-08",
+          "days": 62,
+          "closesTotal": 91
+        },
+        "metrics": {
+          "startEquity": 10000,
+          "endEquity": 9316.199493229211,
+          "totalReturn": -0.06838005067707886,
+          "buyHoldReturn": -0.40636424928854187,
+          "maxDrawdown": -0.09740357295476498,
+          "buyHoldMaxDrawdown": -0.5607574987740314,
+          "trades": 1,
+          "buys": 1,
+          "wins": 0,
+          "winRate": 0,
+          "exposurePct": 0.14516129032258066,
+          "feesPaid": 30.29628554598132,
+          "slippagePaid": 36.35554265517759,
+          "openAtEnd": null
+        },
+        "trades": [
+          {
+            "side": "buy",
+            "day": "2026-10-08",
+            "price": 0.000003276362693282983,
+            "tokens": 1938207767.8686848,
+            "notional": 6385.391274485915,
+            "cost": 35.119652009672535,
+            "volAtEntry": 0.9396448458803422,
+            "fraction": 0.6385391274485915
+          },
+          {
+            "side": "sell",
+            "day": "2026-10-17",
+            "price": 0.0000029579506588248477,
+            "tokens": 1938207767.8686848,
+            "notional": 5733.122943906614,
+            "cost": 31.532176191486375,
+            "reason": "trend exit (EMA10 < EMA30)",
+            "pnl": -683.8005067707882,
+            "returnPct": -0.10708827029958953
+          }
+        ],
+        "curve": [
+          {
+            "day": "2026-09-09",
+            "equity": 10000,
+            "hold": 8665.364631831058
+          },
+          {
+            "day": "2026-09-10",
+            "equity": 10000,
+            "hold": 8086.085447390329
+          },
+          {
+            "day": "2026-09-11",
+            "equity": 10000,
+            "hold": 8323.506267772053
+          },
+          {
+            "day": "2026-09-12",
+            "equity": 10000,
+            "hold": 8496.223806255368
+          },
+          {
+            "day": "2026-09-13",
+            "equity": 10000,
+            "hold": 8246.835087212465
+          },
+          {
+            "day": "2026-09-14",
+            "equity": 10000,
+            "hold": 8375.8964176555
+          },
+          {
+            "day": "2026-09-15",
+            "equity": 10000,
+            "hold": 7857.092908381987
+          },
+          {
+            "day": "2026-09-16",
+            "equity": 10000,
+            "hold": 7914.883463188476
+          },
+          {
+            "day": "2026-09-17",
+            "equity": 10000,
+            "hold": 8274.248830008502
+          },
+          {
+            "day": "2026-09-18",
+            "equity": 10000,
+            "hold": 9292.4474848827
+          },
+          {
+            "day": "2026-09-19",
+            "equity": 10000,
+            "hold": 9246.226082821628
+          },
+          {
+            "day": "2026-09-20",
+            "equity": 10000,
+            "hold": 9194.877445743567
+          },
+          {
+            "day": "2026-09-21",
+            "equity": 10000,
+            "hold": 10309.250517442859
+          },
+          {
+            "day": "2026-09-22",
+            "equity": 10000,
+            "hold": 10913.145919748094
+          },
+          {
+            "day": "2026-09-23",
+            "equity": 10000,
+            "hold": 10713.930245327721
+          },
+          {
+            "day": "2026-09-24",
+            "equity": 10000,
+            "hold": 11336.430259640529
+          },
+          {
+            "day": "2026-09-25",
+            "equity": 10000,
+            "hold": 11316.384285399006
+          },
+          {
+            "day": "2026-09-26",
+            "equity": 10000,
+            "hold": 11118.164791587047
+          },
+          {
+            "day": "2026-09-27",
+            "equity": 10000,
+            "hold": 11246.564709430222
+          },
+          {
+            "day": "2026-09-28",
+            "equity": 10000,
+            "hold": 10544.134685866657
+          },
+          {
+            "day": "2026-09-29",
+            "equity": 10000,
+            "hold": 11083.610111886355
+          },
+          {
+            "day": "2026-09-30",
+            "equity": 10000,
+            "hold": 11623.542066593298
+          },
+          {
+            "day": "2026-10-01",
+            "equity": 10000,
+            "hold": 11415.875759006622
+          },
+          {
+            "day": "2026-10-02",
+            "equity": 10000,
+            "hold": 10899.79396852328
+          },
+          {
+            "day": "2026-10-03",
+            "equity": 10000,
+            "hold": 11541.638167958583
+          },
+          {
+            "day": "2026-10-04",
+            "equity": 10000,
+            "hold": 12017.665428191993
+          },
+          {
+            "day": "2026-10-05",
+            "equity": 10000,
+            "hold": 11793.463256443187
+          },
+          {
+            "day": "2026-10-06",
+            "equity": 10000,
+            "hold": 11196.280123027209
+          },
+          {
+            "day": "2026-10-07",
+            "equity": 10000,
+            "hold": 10672.706425523813
+          },
+          {
+            "day": "2026-10-08",
+            "equity": 9964.880347990327,
+            "hold": 10000
+          },
+          {
+            "day": "2026-10-09",
+            "equity": 10146.931112222224,
+            "hold": 10286.681854028957
+          },
+          {
+            "day": "2026-10-10",
+            "equity": 10203.111620921354,
+            "hold": 10375.151311776692
+          },
+          {
+            "day": "2026-10-11",
+            "equity": 10321.555918105041,
+            "hold": 10561.669785670729
+          },
+          {
+            "day": "2026-10-12",
+            "equity": 9901.96872152578,
+            "hold": 9900.9308102005
+          },
+          {
+            "day": "2026-10-13",
+            "equity": 9890.215811724622,
+            "hold": 9882.423082500225
+          },
+          {
+            "day": "2026-10-14",
+            "equity": 9665.67468426195,
+            "hold": 9528.830132762569
+          },
+          {
+            "day": "2026-10-15",
+            "equity": 9582.525747819047,
+            "hold": 9397.892526647258
+          },
+          {
+            "day": "2026-10-16",
+            "equity": 9526.915430459572,
+            "hold": 9310.32096960921
+          },
+          {
+            "day": "2026-10-17",
+            "equity": 9316.199493229211,
+            "hold": 9028.153888118291
+          },
+          {
+            "day": "2026-10-18",
+            "equity": 9316.199493229211,
+            "hold": 8892.917676610488
+          },
+          {
+            "day": "2026-10-19",
+            "equity": 9316.199493229211,
+            "hold": 8997.473486428005
+          },
+          {
+            "day": "2026-10-20",
+            "equity": 9316.199493229211,
+            "hold": 9383.002949265481
+          },
+          {
+            "day": "2026-10-21",
+            "equity": 9316.199493229211,
+            "hold": 9882.180975118135
+          },
+          {
+            "day": "2026-10-22",
+            "equity": 9316.199493229211,
+            "hold": 9253.229898717094
+          },
+          {
+            "day": "2026-10-23",
+            "equity": 9316.199493229211,
+            "hold": 9323.978024135615
+          },
+          {
+            "day": "2026-10-24",
+            "equity": 9316.199493229211,
+            "hold": 9368.522752073668
+          },
+          {
+            "day": "2026-10-25",
+            "equity": 9316.199493229211,
+            "hold": 9212.159950074172
+          },
+          {
+            "day": "2026-10-26",
+            "equity": 9316.199493229211,
+            "hold": 9168.586137530127
+          },
+          {
+            "day": "2026-10-27",
+            "equity": 9316.199493229211,
+            "hold": 9342.26286978395
+          },
+          {
+            "day": "2026-10-28",
+            "equity": 9316.199493229211,
+            "hold": 9697.852160902246
+          },
+          {
+            "day": "2026-10-29",
+            "equity": 9316.199493229211,
+            "hold": 8632.306615934514
+          },
+          {
+            "day": "2026-10-30",
+            "equity": 9316.199493229211,
+            "hold": 9049.499310432133
+          },
+          {
+            "day": "2026-10-31",
+            "equity": 9316.199493229211,
+            "hold": 8898.008647902336
+          },
+          {
+            "day": "2026-11-01",
+            "equity": 9316.199493229211,
+            "hold": 8844.387138463891
+          },
+          {
+            "day": "2026-11-02",
+            "equity": 9316.199493229211,
+            "hold": 8516.355125599972
+          },
+          {
+            "day": "2026-11-03",
+            "equity": 9316.199493229211,
+            "hold": 8766.732656289782
+          },
+          {
+            "day": "2026-11-04",
+            "equity": 9316.199493229211,
+            "hold": 9366.148294924486
+          },
+          {
+            "day": "2026-11-05",
+            "equity": 9316.199493229211,
+            "hold": 8676.508137151139
+          },
+          {
+            "day": "2026-11-06",
+            "equity": 9316.199493229211,
+            "hold": 8695.744404720357
+          },
+          {
+            "day": "2026-11-07",
+            "equity": 9316.199493229211,
+            "hold": 8532.06916943745
+          },
+          {
+            "day": "2026-11-08",
+            "equity": 9316.199493229211,
+            "hold": 8177.622883127971
+          },
+          {
+            "day": "2026-11-09",
+            "equity": 9316.199493229211,
+            "hold": 8564.091593278696
+          },
+          {
+            "day": "2026-11-10",
+            "equity": 9316.199493229211,
+            "hold": 8594.969686611019
+          },
+          {
+            "day": "2026-11-11",
+            "equity": 9316.199493229211,
+            "hold": 8378.88454003453
+          },
+          {
+            "day": "2026-11-12",
+            "equity": 9316.199493229211,
+            "hold": 8309.504616784274
+          },
+          {
+            "day": "2026-11-13",
+            "equity": 9316.199493229211,
+            "hold": 8197.287974636774
+          },
+          {
+            "day": "2026-11-14",
+            "equity": 9316.199493229211,
+            "hold": 6820.483135348342
+          },
+          {
+            "day": "2026-11-15",
+            "equity": 9316.199493229211,
+            "hold": 7258.496797716575
+          },
+          {
+            "day": "2026-11-16",
+            "equity": 9316.199493229211,
+            "hold": 7133.513140927592
+          },
+          {
+            "day": "2026-11-17",
+            "equity": 9316.199493229211,
+            "hold": 7281.445791988307
+          },
+          {
+            "day": "2026-11-18",
+            "equity": 9316.199493229211,
+            "hold": 7024.357950738543
+          },
+          {
+            "day": "2026-11-19",
+            "equity": 9316.199493229211,
+            "hold": 7041.05771470346
+          },
+          {
+            "day": "2026-11-20",
+            "equity": 9316.199493229211,
+            "hold": 6454.155975346196
+          },
+          {
+            "day": "2026-11-21",
+            "equity": 9316.199493229211,
+            "hold": 6176.120332312409
+          },
+          {
+            "day": "2026-11-22",
+            "equity": 9316.199493229211,
+            "hold": 6259.629064526219
+          },
+          {
+            "day": "2026-11-23",
+            "equity": 9316.199493229211,
+            "hold": 6577.058516534094
+          },
+          {
+            "day": "2026-11-24",
+            "equity": 9316.199493229211,
+            "hold": 6428.941925395955
+          },
+          {
+            "day": "2026-11-25",
+            "equity": 9316.199493229211,
+            "hold": 6485.103856876607
+          },
+          {
+            "day": "2026-11-26",
+            "equity": 9316.199493229211,
+            "hold": 6651.6503522965995
+          },
+          {
+            "day": "2026-11-27",
+            "equity": 9316.199493229211,
+            "hold": 6629.849997665078
+          },
+          {
+            "day": "2026-11-28",
+            "equity": 9316.199493229211,
+            "hold": 6335.407959152954
+          },
+          {
+            "day": "2026-11-29",
+            "equity": 9316.199493229211,
+            "hold": 6216.793355576243
+          },
+          {
+            "day": "2026-11-30",
+            "equity": 9316.199493229211,
+            "hold": 6517.485426269976
+          },
+          {
+            "day": "2026-12-01",
+            "equity": 9316.199493229211,
+            "hold": 6494.513769276476
+          },
+          {
+            "day": "2026-12-02",
+            "equity": 9316.199493229211,
+            "hold": 6515.740175220874
+          },
+          {
+            "day": "2026-12-03",
+            "equity": 9316.199493229211,
+            "hold": 6359.939666381044
+          },
+          {
+            "day": "2026-12-04",
+            "equity": 9316.199493229211,
+            "hold": 5278.669421575903
+          },
+          {
+            "day": "2026-12-05",
+            "equity": 9316.199493229211,
+            "hold": 5284.367608356982
+          },
+          {
+            "day": "2026-12-06",
+            "equity": 9316.199493229211,
+            "hold": 5661.410324328112
+          },
+          {
+            "day": "2026-12-07",
+            "equity": 9316.199493229211,
+            "hold": 5902.913749464244
+          },
+          {
+            "day": "2026-12-08",
+            "equity": 9316.199493229211,
+            "hold": 5936.3575071145815
+          }
+        ]
+      },
+      "series": {
+        "days": 91,
+        "from": "2026-09-09",
+        "to": "2026-12-08"
+      },
+      "sources": [
+        {
+          "label": "CoinGecko coin profile",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/bonk?localization=false&tickers=true&market_data=true&community_data=true&developer_data=true&sparkline=false",
+          "fetchedAt": "2026-12-08T07:11:30.372Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-08T07:11:30.891Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-08T07:11:31.634Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders",
+          "fetchedAt": "2026-12-08T07:11:46.084Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-08T07:11:30.891Z",
+          "fromCache": true
+        }
+      ],
+      "notes": [
+        "The backtest is a rules check, not a promise: one fixed strategy, one 90-day window, decisions and fills at the daily close. Past rules performance does not predict future returns.",
+        "Costs are modelled at 0.25% fee + 0.30% slippage per side. Real long-tail execution can be worse, especially in thin pools — the sizer's liquidity cap exists for that reason.",
+        "Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.",
+        "A research and risk-planning aid, not investment advice."
+      ],
+      "markdown": "# Trade Plan — Bonk (BONK)\n\nGenerated: 2026-12-08T07:11:46.222Z\nSolana mint: `DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263`\nCoinGecko id: `bonk` · market-cap rank #155\nPlan inputs: portfolio $10,000, risk 1.00% per trade.\n\n## Safety context (forked due-diligence checklist)\n**Safety 79/100** (raw 79 of 100 scored) — LOWER RISK PROFILE — passes most checks; still verify the flagged items yourself.\nPrice $0.000001940 (24h -0.2%, 30d -30.2%) · market cap $170,721,901 · 24h volume $20,146,392 · 90d volatility 96% annualised · 90d max drawdown -56.1%\n\n## Position size\n**Size: $996.65 (10.0% of portfolio) ≈ 513,737,943 tokens · stop $0.000001745 (−10.0%) · max loss at stop $100 · binding constraint: volatility rule × haircut**\n\n| Step | How | Value |\n|---|---|---|\n| Daily volatility | annualised 95.8% / √365 | 5.0% |\n| Stop distance | 2 × daily volatility, floored at 2%, capped at 60% | 10.0% |\n| Risk budget | portfolio $10,000 × 1.00% risk | $100 |\n| Raw size (volatility rule) | risk budget / stop distance | $996.65 |\n| Checklist haircut | safety ≥ 70 — full size | $996.65 |\n| Liquidity cap | 1% of 24h volume $20,146,392 — you should be able to exit inside a day without being the market | $201,464 |\n| Portfolio cap | never more than 25% of the portfolio in a single long-tail token | $2,500 |\n\n## Backtest — fixed rules over the last 91 daily closes (2026-09-09 → 2026-12-08)\nStrategy: EMA(10/30) trend filter · volatility-targeted entries (target 60% annualised, min 20%) · trend exit + 15% hard stop · costs 0.25% fee + 0.30% slippage per side · start equity $10,000.\n\n| Metric | Strategy | Buy & hold |\n|---|---|---|\n| Total return | -6.8% | -40.6% |\n| Max drawdown | -9.7% | -56.1% |\n| End equity | $9,316 | $5,936 |\n| Closed trades | 1 (1 buys) | — |\n| Win rate | 0% | — |\n| Time in market | 15% | 100% |\n| Fees paid | $30.3 | — |\n| Slippage (modelled) | $36.36 | — |\n\n### Trade log\n| Side | Day | Price | Notional | Cost | Exit reason / PnL |\n|---|---|---|---|---|---|\n| BUY | 2026-10-08 | $0.000003276 | $6,385 | $35.12 | vol-target entry, 64% of equity |\n| SELL | 2026-10-17 | $0.000002958 | $5,733 | $31.53 | trend exit (EMA10 < EMA30) · PnL $-683.8 (-10.7%) |\n\n## Notes & caveats\n- The backtest is a rules check, not a promise: one fixed strategy, one 90-day window, decisions and fills at the daily close. Past rules performance does not predict future returns.\n- Costs are modelled at 0.25% fee + 0.30% slippage per side. Real long-tail execution can be worse, especially in thin pools — the sizer's liquidity cap exists for that reason.\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- A research and risk-planning aid, not investment advice.\n\n## Sources\n- CoinGecko coin profile: https://pro-api.coingecko.com/api/v3/coins/bonk?localization=false&tickers=true&market_data=true&community_data=true&developer_data=true&sparkline=false — fetched 2026-12-08T07:11:30.372Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=90 — fetched 2026-12-08T07:11:30.891Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-08T07:11:31.634Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/top_holders — fetched 2026-12-08T07:11:46.084Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=90 — fetched 2026-12-08T07:11:30.891Z (disk cache)\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    },
+    {
+      "kind": "trade-plan",
+      "generatedAt": "2026-12-08T07:12:03.023Z",
+      "subject": {
+        "id": "jupiter-exchange-solana",
+        "name": "Jupiter",
+        "symbol": "JUP",
+        "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+      },
+      "params": {
+        "portfolioUsd": 10000,
+        "riskPct": 0.01
+      },
+      "safety": {
+        "score": 66,
+        "scoreOutOf": 100,
+        "safetyPct": 66,
+        "verdict": "MIXED PROFILE — material risks flagged below; deeper manual review warranted.",
+        "breakdown": {
+          "Market & liquidity": 25,
+          "Price behaviour": 10,
+          "Holder concentration": 6.3,
+          "Mint & freeze safety": 15,
+          "Community interest": 10
+        },
+        "weights": {
+          "Market & liquidity": 30,
+          "Price behaviour": 20,
+          "Holder concentration": 25,
+          "Mint & freeze safety": 15,
+          "Community interest": 10
+        }
+      },
+      "facts": {
+        "priceUsd": 0.20142,
+        "volatility90d": 1.0954802896955438,
+        "maxDrawdown90d": -0.4945843560397998,
+        "volume24hUsd": 38158838,
+        "marketCapUsd": 668588816,
+        "change24hPct": -4.95311,
+        "change30dPct": -15.98276,
+        "athChangePct": -89.92904,
+        "marketCapRank": 81
+      },
+      "holderShares": {
+        "top1Share": 0.24776,
+        "top10Share": 0.646891,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 6,
+        "supplyRaw": "6861485377767635",
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "warn",
+          "value": 668588816,
+          "detail": "$100M–$1B — mid-cap, thinner books.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 0.05707370073626837,
+          "detail": "5.71% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 100,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Annualised volatility (90d)",
+          "section": "Price behaviour",
+          "status": "warn",
+          "value": 1.0954802896955438,
+          "detail": "110% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "Max drawdown (90d)",
+          "section": "Price behaviour",
+          "status": "warn",
+          "value": -0.4945843560397998,
+          "detail": "-49.5% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "30d price change",
+          "section": "Price behaviour",
+          "status": "info",
+          "value": -15.98276,
+          "detail": "-16.0% over 30 days (informational, not scored as good/bad).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "fail",
+          "value": 0.646891,
+          "detail": "64.7% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "warn",
+          "value": 0.24776,
+          "detail": "24.8% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — no one can mint new supply.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — holders cannot be frozen out of their tokens.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "pass",
+          "value": 139021,
+          "detail": "139,021 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        },
+        {
+          "name": "CoinGecko sentiment votes (up)",
+          "section": "Community interest",
+          "status": "info",
+          "value": 75,
+          "detail": "75% of CoinGecko votes are positive (informational — vote counts can be small).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sizer": {
+        "params": {
+          "portfolioUsd": 10000,
+          "riskPct": 0.01
+        },
+        "inputs": {
+          "priceUsd": 0.20142,
+          "volatility90d": 1.0954802896955438,
+          "volume24hUsd": 38158838,
+          "marketCapUsd": 668588816,
+          "safetyPct": 66
+        },
+        "steps": [
+          {
+            "label": "Daily volatility",
+            "detail": "annualised 109.5% / √365",
+            "value": 0.05734005903527052,
+            "format": "pct"
+          },
+          {
+            "label": "Stop distance",
+            "detail": "2 × daily volatility, floored at 2%, capped at 60%",
+            "value": 0.11468011807054104,
+            "format": "pct"
+          },
+          {
+            "label": "Risk budget",
+            "detail": "portfolio $10,000 × 1.00% risk",
+            "value": 100,
+            "format": "usd"
+          },
+          {
+            "label": "Raw size (volatility rule)",
+            "detail": "risk budget / stop distance",
+            "value": 871.9907311090216,
+            "format": "usd"
+          },
+          {
+            "label": "Checklist haircut",
+            "detail": "safety 50–69 — half size",
+            "value": 435.9953655545108,
+            "format": "usd"
+          },
+          {
+            "label": "Liquidity cap",
+            "detail": "1% of 24h volume $38,158,838 — you should be able to exit inside a day without being the market",
+            "value": 381588.38,
+            "format": "usd"
+          },
+          {
+            "label": "Portfolio cap",
+            "detail": "never more than 25% of the portfolio in a single long-tail token",
+            "value": 2500,
+            "format": "usd"
+          }
+        ],
+        "caps": [
+          {
+            "name": "volatility rule × haircut",
+            "value": 435.9953655545108
+          },
+          {
+            "name": "liquidity cap (1% of 24h volume)",
+            "value": 381588.38
+          },
+          {
+            "name": "portfolio cap (25% in one name)",
+            "value": 2500
+          }
+        ],
+        "bindingCap": "volatility rule × haircut",
+        "haircut": {
+          "minSafety": 50,
+          "factor": 0.5,
+          "label": "safety 50–69 — half size"
+        },
+        "result": {
+          "sizeUsd": 435.9953655545108,
+          "tokens": 2164.6081101902037,
+          "stopPrice": 0.17832113061823163,
+          "stopFrac": 0.11468011807054104,
+          "maxLossAtStop": 50,
+          "sizeShareOfPortfolio": 0.043599536555451075,
+          "sizeShareOfVolume24h": 0.000011425802996268145
+        }
+      },
+      "backtest": {
+        "params": {
+          "startEquity": 10000,
+          "emaFast": 10,
+          "emaSlow": 30,
+          "volWindow": 20,
+          "targetVol": 0.6,
+          "minVol": 0.2,
+          "stopLoss": 0.15,
+          "feeRate": 0.0025,
+          "slippageRate": 0.003
+        },
+        "window": {
+          "from": "2026-10-08",
+          "to": "2026-12-08",
+          "days": 62,
+          "closesTotal": 91
+        },
+        "metrics": {
+          "startEquity": 10000,
+          "endEquity": 9049.919660286952,
+          "totalReturn": -0.09500803397130475,
+          "buyHoldReturn": -0.405066737356912,
+          "maxDrawdown": -0.1459718475120193,
+          "buyHoldMaxDrawdown": -0.4945843560397998,
+          "trades": 1,
+          "buys": 1,
+          "wins": 0,
+          "winRate": 0,
+          "exposurePct": 0.25806451612903225,
+          "feesPaid": 26.925271205833717,
+          "slippagePaid": 32.31032544700046,
+          "openAtEnd": null
+        },
+        "trades": [
+          {
+            "side": "buy",
+            "day": "2026-10-08",
+            "price": 0.3380897762195508,
+            "tokens": 17197.794776458115,
+            "notional": 5846.554637951215,
+            "cost": 32.15605050873168,
+            "volAtEntry": 1.0262454336871734,
+            "fraction": 0.5846554637951216
+          },
+          {
+            "side": "sell",
+            "day": "2026-10-24",
+            "price": 0.28628983589931384,
+            "tokens": 17197.794776458115,
+            "notional": 4923.553844382271,
+            "cost": 27.079546144102487,
+            "reason": "hard stop (−15% from entry)",
+            "pnl": -950.0803397130476,
+            "returnPct": -0.16250260171107891
+          }
+        ],
+        "curve": [
+          {
+            "day": "2026-09-09",
+            "equity": 10000,
+            "hold": 6809.95897262295
+          },
+          {
+            "day": "2026-09-10",
+            "equity": 10000,
+            "hold": 6712.0282473626
+          },
+          {
+            "day": "2026-09-11",
+            "equity": 10000,
+            "hold": 7179.069151708589
+          },
+          {
+            "day": "2026-09-12",
+            "equity": 10000,
+            "hold": 7171.4953328273905
+          },
+          {
+            "day": "2026-09-13",
+            "equity": 10000,
+            "hold": 6780.781481664055
+          },
+          {
+            "day": "2026-09-14",
+            "equity": 10000,
+            "hold": 7127.611963646307
+          },
+          {
+            "day": "2026-09-15",
+            "equity": 10000,
+            "hold": 6426.870978813119
+          },
+          {
+            "day": "2026-09-16",
+            "equity": 10000,
+            "hold": 6276.492885679493
+          },
+          {
+            "day": "2026-09-17",
+            "equity": 10000,
+            "hold": 6971.633049096366
+          },
+          {
+            "day": "2026-09-18",
+            "equity": 10000,
+            "hold": 7815.905407131831
+          },
+          {
+            "day": "2026-09-19",
+            "equity": 10000,
+            "hold": 8322.835674656188
+          },
+          {
+            "day": "2026-09-20",
+            "equity": 10000,
+            "hold": 8546.805938021356
+          },
+          {
+            "day": "2026-09-21",
+            "equity": 10000,
+            "hold": 8777.711958820155
+          },
+          {
+            "day": "2026-09-22",
+            "equity": 10000,
+            "hold": 8958.620826369483
+          },
+          {
+            "day": "2026-09-23",
+            "equity": 10000,
+            "hold": 8573.121908641884
+          },
+          {
+            "day": "2026-09-24",
+            "equity": 10000,
+            "hold": 8908.506404941156
+          },
+          {
+            "day": "2026-09-25",
+            "equity": 10000,
+            "hold": 10180.879377042753
+          },
+          {
+            "day": "2026-09-26",
+            "equity": 10000,
+            "hold": 10034.902567962039
+          },
+          {
+            "day": "2026-09-27",
+            "equity": 10000,
+            "hold": 10857.887796982357
+          },
+          {
+            "day": "2026-09-28",
+            "equity": 10000,
+            "hold": 9584.698060414354
+          },
+          {
+            "day": "2026-09-29",
+            "equity": 10000,
+            "hold": 9733.800846597655
+          },
+          {
+            "day": "2026-09-30",
+            "equity": 10000,
+            "hold": 9745.18700928937
+          },
+          {
+            "day": "2026-10-01",
+            "equity": 10000,
+            "hold": 9592.191238060928
+          },
+          {
+            "day": "2026-10-02",
+            "equity": 10000,
+            "hold": 9277.793603224121
+          },
+          {
+            "day": "2026-10-03",
+            "equity": 10000,
+            "hold": 9713.632893260654
+          },
+          {
+            "day": "2026-10-04",
+            "equity": 10000,
+            "hold": 9933.299592529784
+          },
+          {
+            "day": "2026-10-05",
+            "equity": 10000,
+            "hold": 10314.829328016554
+          },
+          {
+            "day": "2026-10-06",
+            "equity": 10000,
+            "hold": 10429.167149324852
+          },
+          {
+            "day": "2026-10-07",
+            "equity": 10000,
+            "hold": 10559.621210777337
+          },
+          {
+            "day": "2026-10-08",
+            "equity": 9967.843949491267,
+            "hold": 10000
+          },
+          {
+            "day": "2026-10-09",
+            "equity": 10596.746294513187,
+            "hold": 11081.629227105579
+          },
+          {
+            "day": "2026-10-10",
+            "equity": 10293.431025264352,
+            "hold": 10559.966900921214
+          },
+          {
+            "day": "2026-10-11",
+            "equity": 10434.276554207501,
+            "hold": 10802.202665850256
+          },
+          {
+            "day": "2026-10-12",
+            "equity": 9930.329384141545,
+            "hold": 9935.47988706735
+          },
+          {
+            "day": "2026-10-13",
+            "equity": 9851.561352764385,
+            "hold": 9800.009244330065
+          },
+          {
+            "day": "2026-10-14",
+            "equity": 9676.271024667718,
+            "hold": 9498.532960135777
+          },
+          {
+            "day": "2026-10-15",
+            "equity": 9526.5702679862,
+            "hold": 9241.06736944712
+          },
+          {
+            "day": "2026-10-16",
+            "equity": 9416.233226966331,
+            "hold": 9051.30218675365
+          },
+          {
+            "day": "2026-10-17",
+            "equity": 9161.349860291291,
+            "hold": 8612.93635606306
+          },
+          {
+            "day": "2026-10-18",
+            "equity": 9107.816193752966,
+            "hold": 8520.86549828949
+          },
+          {
+            "day": "2026-10-19",
+            "equity": 9206.371993397159,
+            "hold": 8690.368497029629
+          },
+          {
+            "day": "2026-10-20",
+            "equity": 9577.781778957682,
+            "hold": 9329.144425399363
+          },
+          {
+            "day": "2026-10-21",
+            "equity": 9796.77012116764,
+            "hold": 9705.775540237126
+          },
+          {
+            "day": "2026-10-22",
+            "equity": 9498.812578768493,
+            "hold": 9193.327798792887
+          },
+          {
+            "day": "2026-10-23",
+            "equity": 9241.413109154251,
+            "hold": 8750.63460233719
+          },
+          {
+            "day": "2026-10-24",
+            "equity": 9049.919660286952,
+            "hold": 8467.86433770778
+          },
+          {
+            "day": "2026-10-25",
+            "equity": 9049.919660286952,
+            "hold": 8375.753816995795
+          },
+          {
+            "day": "2026-10-26",
+            "equity": 9049.919660286952,
+            "hold": 8168.507920708253
+          },
+          {
+            "day": "2026-10-27",
+            "equity": 9049.919660286952,
+            "hold": 8254.505360761434
+          },
+          {
+            "day": "2026-10-28",
+            "equity": 9049.919660286952,
+            "hold": 8376.51738907661
+          },
+          {
+            "day": "2026-10-29",
+            "equity": 9049.919660286952,
+            "hold": 7457.4625022787495
+          },
+          {
+            "day": "2026-10-30",
+            "equity": 9049.919660286952,
+            "hold": 7643.33272009646
+          },
+          {
+            "day": "2026-10-31",
+            "equity": 9049.919660286952,
+            "hold": 7619.242497563942
+          },
+          {
+            "day": "2026-11-01",
+            "equity": 9049.919660286952,
+            "hold": 7567.965139097607
+          },
+          {
+            "day": "2026-11-02",
+            "equity": 9049.919660286952,
+            "hold": 7169.998493735568
+          },
+          {
+            "day": "2026-11-03",
+            "equity": 9049.919660286952,
+            "hold": 7406.470842682515
+          },
+          {
+            "day": "2026-11-04",
+            "equity": 9049.919660286952,
+            "hold": 7798.469644558692
+          },
+          {
+            "day": "2026-11-05",
+            "equity": 9049.919660286952,
+            "hold": 7110.524257103109
+          },
+          {
+            "day": "2026-11-06",
+            "equity": 9049.919660286952,
+            "hold": 7216.839253681754
+          },
+          {
+            "day": "2026-11-07",
+            "equity": 9049.919660286952,
+            "hold": 7113.4776245948315
+          },
+          {
+            "day": "2026-11-08",
+            "equity": 9049.919660286952,
+            "hold": 6831.239433952666
+          },
+          {
+            "day": "2026-11-09",
+            "equity": 9049.919660286952,
+            "hold": 7520.250418815
+          },
+          {
+            "day": "2026-11-10",
+            "equity": 9049.919660286952,
+            "hold": 7383.042412757201
+          },
+          {
+            "day": "2026-11-11",
+            "equity": 9049.919660286952,
+            "hold": 7518.448713464657
+          },
+          {
+            "day": "2026-11-12",
+            "equity": 9049.919660286952,
+            "hold": 7807.748085751102
+          },
+          {
+            "day": "2026-11-13",
+            "equity": 9049.919660286952,
+            "hold": 7772.743784973797
+          },
+          {
+            "day": "2026-11-14",
+            "equity": 9049.919660286952,
+            "hold": 7201.693054679738
+          },
+          {
+            "day": "2026-11-15",
+            "equity": 9049.919660286952,
+            "hold": 7885.027057339612
+          },
+          {
+            "day": "2026-11-16",
+            "equity": 9049.919660286952,
+            "hold": 7180.794816292373
+          },
+          {
+            "day": "2026-11-17",
+            "equity": 9049.919660286952,
+            "hold": 7609.594832322923
+          },
+          {
+            "day": "2026-11-18",
+            "equity": 9049.919660286952,
+            "hold": 7492.329405800242
+          },
+          {
+            "day": "2026-11-19",
+            "equity": 9049.919660286952,
+            "hold": 7396.873764110202
+          },
+          {
+            "day": "2026-11-20",
+            "equity": 9049.919660286952,
+            "hold": 6765.742129736548
+          },
+          {
+            "day": "2026-11-21",
+            "equity": 9049.919660286952,
+            "hold": 6424.014415761791
+          },
+          {
+            "day": "2026-11-22",
+            "equity": 9049.919660286952,
+            "hold": 6593.861985304295
+          },
+          {
+            "day": "2026-11-23",
+            "equity": 9049.919660286952,
+            "hold": 6929.35825011215
+          },
+          {
+            "day": "2026-11-24",
+            "equity": 9049.919660286952,
+            "hold": 6605.661938020747
+          },
+          {
+            "day": "2026-11-25",
+            "equity": 9049.919660286952,
+            "hold": 6668.579020466787
+          },
+          {
+            "day": "2026-11-26",
+            "equity": 9049.919660286952,
+            "hold": 6983.053171451884
+          },
+          {
+            "day": "2026-11-27",
+            "equity": 9049.919660286952,
+            "hold": 7301.933362998519
+          },
+          {
+            "day": "2026-11-28",
+            "equity": 9049.919660286952,
+            "hold": 7006.966124245478
+          },
+          {
+            "day": "2026-11-29",
+            "equity": 9049.919660286952,
+            "hold": 7283.6527700406705
+          },
+          {
+            "day": "2026-11-30",
+            "equity": 9049.919660286952,
+            "hold": 7350.35579667017
+          },
+          {
+            "day": "2026-12-01",
+            "equity": 9049.919660286952,
+            "hold": 7075.535585411749
+          },
+          {
+            "day": "2026-12-02",
+            "equity": 9049.919660286952,
+            "hold": 6918.789031260572
+          },
+          {
+            "day": "2026-12-03",
+            "equity": 9049.919660286952,
+            "hold": 7079.577297116404
+          },
+          {
+            "day": "2026-12-04",
+            "equity": 9049.919660286952,
+            "hold": 5785.88032196384
+          },
+          {
+            "day": "2026-12-05",
+            "equity": 9049.919660286952,
+            "hold": 5600.828771945742
+          },
+          {
+            "day": "2026-12-06",
+            "equity": 9049.919660286952,
+            "hold": 6195.733535591052
+          },
+          {
+            "day": "2026-12-07",
+            "equity": 9049.919660286952,
+            "hold": 5920.675107482471
+          },
+          {
+            "day": "2026-12-08",
+            "equity": 9049.919660286952,
+            "hold": 5949.33262643088
+          }
+        ]
+      },
+      "series": {
+        "days": 91,
+        "from": "2026-09-09",
+        "to": "2026-12-08"
+      },
+      "sources": [
+        {
+          "label": "CoinGecko coin profile",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana?localization=false&tickers=true&market_data=true&community_data=true&developer_data=true&sparkline=false",
+          "fetchedAt": "2026-12-08T07:11:47.782Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-08T07:11:48.272Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-08T07:11:49.053Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/top_holders",
+          "fetchedAt": "2026-12-08T07:12:03.016Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-08T07:11:48.272Z",
+          "fromCache": true
+        }
+      ],
+      "notes": [
+        "The backtest is a rules check, not a promise: one fixed strategy, one 90-day window, decisions and fills at the daily close. Past rules performance does not predict future returns.",
+        "Costs are modelled at 0.25% fee + 0.30% slippage per side. Real long-tail execution can be worse, especially in thin pools — the sizer's liquidity cap exists for that reason.",
+        "Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.",
+        "A research and risk-planning aid, not investment advice."
+      ],
+      "markdown": "# Trade Plan — Jupiter (JUP)\n\nGenerated: 2026-12-08T07:12:03.023Z\nSolana mint: `JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN`\nCoinGecko id: `jupiter-exchange-solana` · market-cap rank #81\nPlan inputs: portfolio $10,000, risk 1.00% per trade.\n\n## Safety context (forked due-diligence checklist)\n**Safety 66/100** (raw 66 of 100 scored) — MIXED PROFILE — material risks flagged below; deeper manual review warranted.\nPrice $0.2014 (24h -5.0%, 30d -16.0%) · market cap $668,588,816 · 24h volume $38,158,838 · 90d volatility 110% annualised · 90d max drawdown -49.5%\n\n## Position size\n**Size: $436 (4.4% of portfolio) ≈ 2,165 tokens · stop $0.1783 (−11.5%) · max loss at stop $50 · binding constraint: volatility rule × haircut**\n\n| Step | How | Value |\n|---|---|---|\n| Daily volatility | annualised 109.5% / √365 | 5.7% |\n| Stop distance | 2 × daily volatility, floored at 2%, capped at 60% | 11.5% |\n| Risk budget | portfolio $10,000 × 1.00% risk | $100 |\n| Raw size (volatility rule) | risk budget / stop distance | $871.99 |\n| Checklist haircut | safety 50–69 — half size | $436 |\n| Liquidity cap | 1% of 24h volume $38,158,838 — you should be able to exit inside a day without being the market | $381,588 |\n| Portfolio cap | never more than 25% of the portfolio in a single long-tail token | $2,500 |\n\n## Backtest — fixed rules over the last 91 daily closes (2026-09-09 → 2026-12-08)\nStrategy: EMA(10/30) trend filter · volatility-targeted entries (target 60% annualised, min 20%) · trend exit + 15% hard stop · costs 0.25% fee + 0.30% slippage per side · start equity $10,000.\n\n| Metric | Strategy | Buy & hold |\n|---|---|---|\n| Total return | -9.5% | -40.5% |\n| Max drawdown | -14.6% | -49.5% |\n| End equity | $9,050 | $5,949 |\n| Closed trades | 1 (1 buys) | — |\n| Win rate | 0% | — |\n| Time in market | 26% | 100% |\n| Fees paid | $26.93 | — |\n| Slippage (modelled) | $32.31 | — |\n\n### Trade log\n| Side | Day | Price | Notional | Cost | Exit reason / PnL |\n|---|---|---|---|---|---|\n| BUY | 2026-10-08 | $0.3381 | $5,847 | $32.16 | vol-target entry, 58% of equity |\n| SELL | 2026-10-24 | $0.2863 | $4,924 | $27.08 | hard stop (−15% from entry) · PnL $-950.08 (-16.3%) |\n\n## Notes & caveats\n- The backtest is a rules check, not a promise: one fixed strategy, one 90-day window, decisions and fills at the daily close. Past rules performance does not predict future returns.\n- Costs are modelled at 0.25% fee + 0.30% slippage per side. Real long-tail execution can be worse, especially in thin pools — the sizer's liquidity cap exists for that reason.\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- A research and risk-planning aid, not investment advice.\n\n## Sources\n- CoinGecko coin profile: https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana?localization=false&tickers=true&market_data=true&community_data=true&developer_data=true&sparkline=false — fetched 2026-12-08T07:11:47.782Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=90 — fetched 2026-12-08T07:11:48.272Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-08T07:11:49.053Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/top_holders — fetched 2026-12-08T07:12:03.016Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=90 — fetched 2026-12-08T07:11:48.272Z (disk cache)\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    },
+    {
+      "kind": "trade-plan",
+      "generatedAt": "2026-12-08T07:12:19.216Z",
+      "subject": {
+        "id": "usd-coin",
+        "name": "USDC",
+        "symbol": "USDC",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+      },
+      "params": {
+        "portfolioUsd": 10000,
+        "riskPct": 0.01
+      },
+      "safety": {
+        "score": 76,
+        "scoreOutOf": 100,
+        "safetyPct": 76,
+        "verdict": "LOWER RISK PROFILE — passes most checks; still verify the flagged items yourself.",
+        "breakdown": {
+          "Market & liquidity": 30,
+          "Price behaviour": 20,
+          "Holder concentration": 12.5,
+          "Mint & freeze safety": 3.8,
+          "Community interest": 10
+        },
+        "weights": {
+          "Market & liquidity": 30,
+          "Price behaviour": 20,
+          "Holder concentration": 25,
+          "Mint & freeze safety": 15,
+          "Community interest": 10
+        }
+      },
+      "facts": {
+        "priceUsd": 0.999658,
+        "volatility90d": 0.003294848104879663,
+        "maxDrawdown90d": -0.0009417398086972728,
+        "volume24hUsd": 18197698012,
+        "marketCapUsd": 69350061209,
+        "change24hPct": -0.02736,
+        "change30dPct": 0.00447,
+        "athChangePct": -4.19823,
+        "marketCapRank": 4
+      },
+      "holderShares": {
+        "top1Share": 0.176873,
+        "top10Share": 0.4167520000000001,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 6,
+        "supplyRaw": "8604092033712376",
+        "mintAuthority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+        "freezeAuthority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar"
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 69350061209,
+          "detail": "≥ $1B — large-cap for a Solana token.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 0.2624034888326583,
+          "detail": "26.24% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 100,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Annualised volatility (90d)",
+          "section": "Price behaviour",
+          "status": "pass",
+          "value": 0.003294848104879663,
+          "detail": "0% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "Max drawdown (90d)",
+          "section": "Price behaviour",
+          "status": "pass",
+          "value": -0.0009417398086972728,
+          "detail": "-0.1% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "30d price change",
+          "section": "Price behaviour",
+          "status": "info",
+          "value": 0.00447,
+          "detail": "+0.0% over 30 days (informational, not scored as good/bad).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "warn",
+          "value": 0.4167520000000001,
+          "detail": "41.7% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "warn",
+          "value": 0.176873,
+          "detail": "17.7% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "fail",
+          "value": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+          "detail": "ACTIVE (BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG) — supply can be inflated by the authority holder.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "warn",
+          "value": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+          "detail": "ACTIVE (7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar) — the authority can freeze token accounts.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "pass",
+          "value": 263347,
+          "detail": "263,347 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        },
+        {
+          "name": "CoinGecko sentiment votes (up)",
+          "section": "Community interest",
+          "status": "info",
+          "value": 30,
+          "detail": "30% of CoinGecko votes are positive (informational — vote counts can be small).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sizer": {
+        "params": {
+          "portfolioUsd": 10000,
+          "riskPct": 0.01
+        },
+        "inputs": {
+          "priceUsd": 0.999658,
+          "volatility90d": 0.003294848104879663,
+          "volume24hUsd": 18197698012,
+          "marketCapUsd": 69350061209,
+          "safetyPct": 76
+        },
+        "steps": [
+          {
+            "label": "Daily volatility",
+            "detail": "annualised 0.3% / √365",
+            "value": 0.0001724602319395045,
+            "format": "pct"
+          },
+          {
+            "label": "Stop distance",
+            "detail": "2 × daily volatility, floored at 2%, capped at 60%",
+            "value": 0.02,
+            "format": "pct"
+          },
+          {
+            "label": "Risk budget",
+            "detail": "portfolio $10,000 × 1.00% risk",
+            "value": 100,
+            "format": "usd"
+          },
+          {
+            "label": "Raw size (volatility rule)",
+            "detail": "risk budget / stop distance",
+            "value": 5000,
+            "format": "usd"
+          },
+          {
+            "label": "Checklist haircut",
+            "detail": "safety ≥ 70 — full size",
+            "value": 5000,
+            "format": "usd"
+          },
+          {
+            "label": "Liquidity cap",
+            "detail": "1% of 24h volume $18,197,698,012 — you should be able to exit inside a day without being the market",
+            "value": 181976980.12,
+            "format": "usd"
+          },
+          {
+            "label": "Portfolio cap",
+            "detail": "never more than 25% of the portfolio in a single long-tail token",
+            "value": 2500,
+            "format": "usd"
+          }
+        ],
+        "caps": [
+          {
+            "name": "volatility rule × haircut",
+            "value": 5000
+          },
+          {
+            "name": "liquidity cap (1% of 24h volume)",
+            "value": 181976980.12
+          },
+          {
+            "name": "portfolio cap (25% in one name)",
+            "value": 2500
+          }
+        ],
+        "bindingCap": "portfolio cap (25% in one name)",
+        "haircut": {
+          "minSafety": 70,
+          "factor": 1,
+          "label": "safety ≥ 70 — full size"
+        },
+        "result": {
+          "sizeUsd": 2500,
+          "tokens": 2500.8552925100385,
+          "stopPrice": 0.97966484,
+          "stopFrac": 0.02,
+          "maxLossAtStop": 50,
+          "sizeShareOfPortfolio": 0.25,
+          "sizeShareOfVolume24h": 1.3738001357926918e-7
+        }
+      },
+      "backtest": {
+        "params": {
+          "startEquity": 10000,
+          "emaFast": 10,
+          "emaSlow": 30,
+          "volWindow": 20,
+          "targetVol": 0.6,
+          "minVol": 0.2,
+          "stopLoss": 0.15,
+          "feeRate": 0.0025,
+          "slippageRate": 0.003
+        },
+        "window": {
+          "from": "2026-10-08",
+          "to": "2026-12-08",
+          "days": 62,
+          "closesTotal": 91
+        },
+        "metrics": {
+          "startEquity": 10000,
+          "endEquity": 10000,
+          "totalReturn": 0,
+          "buyHoldReturn": 0.000011049251072092758,
+          "maxDrawdown": 0,
+          "buyHoldMaxDrawdown": -0.0009417398086974949,
+          "trades": 0,
+          "buys": 0,
+          "wins": 0,
+          "winRate": null,
+          "exposurePct": 0,
+          "feesPaid": 0,
+          "slippagePaid": 0,
+          "openAtEnd": null
+        },
+        "trades": [],
+        "curve": [
+          {
+            "day": "2026-09-09",
+            "equity": 10000,
+            "hold": 10002.339211725859
+          },
+          {
+            "day": "2026-09-10",
+            "equity": 10000,
+            "hold": 10002.052250954135
+          },
+          {
+            "day": "2026-09-11",
+            "equity": 10000,
+            "hold": 10001.950830351358
+          },
+          {
+            "day": "2026-09-12",
+            "equity": 10000,
+            "hold": 10002.542237604746
+          },
+          {
+            "day": "2026-09-13",
+            "equity": 10000,
+            "hold": 10000.625645569397
+          },
+          {
+            "day": "2026-09-14",
+            "equity": 10000,
+            "hold": 10002.4921105044
+          },
+          {
+            "day": "2026-09-15",
+            "equity": 10000,
+            "hold": 10000.469098701495
+          },
+          {
+            "day": "2026-09-16",
+            "equity": 10000,
+            "hold": 10000.240242358748
+          },
+          {
+            "day": "2026-09-17",
+            "equity": 10000,
+            "hold": 9999.930678429364
+          },
+          {
+            "day": "2026-09-18",
+            "equity": 10000,
+            "hold": 10001.483686752117
+          },
+          {
+            "day": "2026-09-19",
+            "equity": 10000,
+            "hold": 10000.199654496688
+          },
+          {
+            "day": "2026-09-20",
+            "equity": 10000,
+            "hold": 10000.95249605785
+          },
+          {
+            "day": "2026-09-21",
+            "equity": 10000,
+            "hold": 10002.191181571521
+          },
+          {
+            "day": "2026-09-22",
+            "equity": 10000,
+            "hold": 10002.446135189171
+          },
+          {
+            "day": "2026-09-23",
+            "equity": 10000,
+            "hold": 10002.247670128741
+          },
+          {
+            "day": "2026-09-24",
+            "equity": 10000,
+            "hold": 10001.593870205408
+          },
+          {
+            "day": "2026-09-25",
+            "equity": 10000,
+            "hold": 10002.261775331868
+          },
+          {
+            "day": "2026-09-26",
+            "equity": 10000,
+            "hold": 10002.294375838861
+          },
+          {
+            "day": "2026-09-27",
+            "equity": 10000,
+            "hold": 10001.842197041107
+          },
+          {
+            "day": "2026-09-28",
+            "equity": 10000,
+            "hold": 10002.680280873068
+          },
+          {
+            "day": "2026-09-29",
+            "equity": 10000,
+            "hold": 10002.324496957475
+          },
+          {
+            "day": "2026-09-30",
+            "equity": 10000,
+            "hold": 10001.361554746238
+          },
+          {
+            "day": "2026-10-01",
+            "equity": 10000,
+            "hold": 10002.156597747027
+          },
+          {
+            "day": "2026-10-02",
+            "equity": 10000,
+            "hold": 10003.240439903218
+          },
+          {
+            "day": "2026-10-03",
+            "equity": 10000,
+            "hold": 10003.407679343012
+          },
+          {
+            "day": "2026-10-04",
+            "equity": 10000,
+            "hold": 10002.842209306134
+          },
+          {
+            "day": "2026-10-05",
+            "equity": 10000,
+            "hold": 10002.952895082492
+          },
+          {
+            "day": "2026-10-06",
+            "equity": 10000,
+            "hold": 10003.053062312614
+          },
+          {
+            "day": "2026-10-07",
+            "equity": 10000,
+            "hold": 10000.717387509649
+          },
+          {
+            "day": "2026-10-08",
+            "equity": 10000,
+            "hold": 10000
+          },
+          {
+            "day": "2026-10-09",
+            "equity": 10000,
+            "hold": 10000.427240972014
+          },
+          {
+            "day": "2026-10-10",
+            "equity": 10000,
+            "hold": 10000.671735191827
+          },
+          {
+            "day": "2026-10-11",
+            "equity": 10000,
+            "hold": 10000.385874073896
+          },
+          {
+            "day": "2026-10-12",
+            "equity": 10000,
+            "hold": 10000.972514618752
+          },
+          {
+            "day": "2026-10-13",
+            "equity": 10000,
+            "hold": 10002.174287099968
+          },
+          {
+            "day": "2026-10-14",
+            "equity": 10000,
+            "hold": 10000.341861986493
+          },
+          {
+            "day": "2026-10-15",
+            "equity": 10000,
+            "hold": 9999.330873837733
+          },
+          {
+            "day": "2026-10-16",
+            "equity": 10000,
+            "hold": 10001.744068547952
+          },
+          {
+            "day": "2026-10-17",
+            "equity": 10000,
+            "hold": 10001.237988753737
+          },
+          {
+            "day": "2026-10-18",
+            "equity": 10000,
+            "hold": 10001.85732902797
+          },
+          {
+            "day": "2026-10-19",
+            "equity": 10000,
+            "hold": 10002.087170064515
+          },
+          {
+            "day": "2026-10-20",
+            "equity": 10000,
+            "hold": 10000.987621952667
+          },
+          {
+            "day": "2026-10-21",
+            "equity": 10000,
+            "hold": 10000.903117528474
+          },
+          {
+            "day": "2026-10-22",
+            "equity": 10000,
+            "hold": 9998.524501525004
+          },
+          {
+            "day": "2026-10-23",
+            "equity": 10000,
+            "hold": 10001.007244302997
+          },
+          {
+            "day": "2026-10-24",
+            "equity": 10000,
+            "hold": 9999.451688006327
+          },
+          {
+            "day": "2026-10-25",
+            "equity": 10000,
+            "hold": 9999.737745184175
+          },
+          {
+            "day": "2026-10-26",
+            "equity": 10000,
+            "hold": 9996.490276935026
+          },
+          {
+            "day": "2026-10-27",
+            "equity": 10000,
+            "hold": 9997.106141647673
+          },
+          {
+            "day": "2026-10-28",
+            "equity": 10000,
+            "hold": 9998.772230608734
+          },
+          {
+            "day": "2026-10-29",
+            "equity": 10000,
+            "hold": 9995.216616526004
+          },
+          {
+            "day": "2026-10-30",
+            "equity": 10000,
+            "hold": 10001.145066890136
+          },
+          {
+            "day": "2026-10-31",
+            "equity": 10000,
+            "hold": 10004.392593865994
+          },
+          {
+            "day": "2026-11-01",
+            "equity": 10000,
+            "hold": 10001.317611193488
+          },
+          {
+            "day": "2026-11-02",
+            "equity": 10000,
+            "hold": 9996.21025259522
+          },
+          {
+            "day": "2026-11-03",
+            "equity": 10000,
+            "hold": 9999.83145847863
+          },
+          {
+            "day": "2026-11-04",
+            "equity": 10000,
+            "hold": 10000.473066887615
+          },
+          {
+            "day": "2026-11-05",
+            "equity": 10000,
+            "hold": 9998.337358345398
+          },
+          {
+            "day": "2026-11-06",
+            "equity": 10000,
+            "hold": 9999.491437357254
+          },
+          {
+            "day": "2026-11-07",
+            "equity": 10000,
+            "hold": 9998.983239812505
+          },
+          {
+            "day": "2026-11-08",
+            "equity": 10000,
+            "hold": 9998.89248289642
+          },
+          {
+            "day": "2026-11-09",
+            "equity": 10000,
+            "hold": 9998.328697182973
+          },
+          {
+            "day": "2026-11-10",
+            "equity": 10000,
+            "hold": 9999.03426826042
+          },
+          {
+            "day": "2026-11-11",
+            "equity": 10000,
+            "hold": 9999.191910484642
+          },
+          {
+            "day": "2026-11-12",
+            "equity": 10000,
+            "hold": 9998.928624675988
+          },
+          {
+            "day": "2026-11-13",
+            "equity": 10000,
+            "hold": 9998.32377046369
+          },
+          {
+            "day": "2026-11-14",
+            "equity": 10000,
+            "hold": 10000.153713200854
+          },
+          {
+            "day": "2026-11-15",
+            "equity": 10000,
+            "hold": 10001.339671739708
+          },
+          {
+            "day": "2026-11-16",
+            "equity": 10000,
+            "hold": 10000.190423409604
+          },
+          {
+            "day": "2026-11-17",
+            "equity": 10000,
+            "hold": 9999.290065281908
+          },
+          {
+            "day": "2026-11-18",
+            "equity": 10000,
+            "hold": 9998.917014316905
+          },
+          {
+            "day": "2026-11-19",
+            "equity": 10000,
+            "hold": 9999.496384240325
+          },
+          {
+            "day": "2026-11-20",
+            "equity": 10000,
+            "hold": 9995.934255610733
+          },
+          {
+            "day": "2026-11-21",
+            "equity": 10000,
+            "hold": 9996.209677249828
+          },
+          {
+            "day": "2026-11-22",
+            "equity": 10000,
+            "hold": 9995.999287303592
+          },
+          {
+            "day": "2026-11-23",
+            "equity": 10000,
+            "hold": 9999.498375270987
+          },
+          {
+            "day": "2026-11-24",
+            "equity": 10000,
+            "hold": 9997.744980969532
+          },
+          {
+            "day": "2026-11-25",
+            "equity": 10000,
+            "hold": 9997.99619753279
+          },
+          {
+            "day": "2026-11-26",
+            "equity": 10000,
+            "hold": 9999.236544894704
+          },
+          {
+            "day": "2026-11-27",
+            "equity": 10000,
+            "hold": 10001.23603950898
+          },
+          {
+            "day": "2026-11-28",
+            "equity": 10000,
+            "hold": 10001.795609119175
+          },
+          {
+            "day": "2026-11-29",
+            "equity": 10000,
+            "hold": 10000.119114536707
+          },
+          {
+            "day": "2026-11-30",
+            "equity": 10000,
+            "hold": 9997.881685016486
+          },
+          {
+            "day": "2026-12-01",
+            "equity": 10000,
+            "hold": 9999.507745477913
+          },
+          {
+            "day": "2026-12-02",
+            "equity": 10000,
+            "hold": 9997.950202941818
+          },
+          {
+            "day": "2026-12-03",
+            "equity": 10000,
+            "hold": 9994.971059098512
+          },
+          {
+            "day": "2026-12-04",
+            "equity": 10000,
+            "hold": 9997.244968337316
+          },
+          {
+            "day": "2026-12-05",
+            "equity": 10000,
+            "hold": 9999.67499309211
+          },
+          {
+            "day": "2026-12-06",
+            "equity": 10000,
+            "hold": 10000.04772074291
+          },
+          {
+            "day": "2026-12-07",
+            "equity": 10000,
+            "hold": 10001.52279195667
+          },
+          {
+            "day": "2026-12-08",
+            "equity": 10000,
+            "hold": 10000.110492510721
+          }
+        ]
+      },
+      "series": {
+        "days": 91,
+        "from": "2026-09-09",
+        "to": "2026-12-08"
+      },
+      "sources": [
+        {
+          "label": "CoinGecko coin profile",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/usd-coin?localization=false&tickers=true&market_data=true&community_data=true&developer_data=true&sparkline=false",
+          "fetchedAt": "2026-12-08T07:12:04.561Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-08T07:12:04.852Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-08T07:12:05.351Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/top_holders",
+          "fetchedAt": "2026-12-08T07:12:19.209Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-08T07:12:04.852Z",
+          "fromCache": true
+        }
+      ],
+      "notes": [
+        "The backtest is a rules check, not a promise: one fixed strategy, one 90-day window, decisions and fills at the daily close. Past rules performance does not predict future returns.",
+        "Costs are modelled at 0.25% fee + 0.30% slippage per side. Real long-tail execution can be worse, especially in thin pools — the sizer's liquidity cap exists for that reason.",
+        "Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.",
+        "A research and risk-planning aid, not investment advice."
+      ],
+      "markdown": "# Trade Plan — USDC (USDC)\n\nGenerated: 2026-12-08T07:12:19.216Z\nSolana mint: `EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v`\nCoinGecko id: `usd-coin` · market-cap rank #4\nPlan inputs: portfolio $10,000, risk 1.00% per trade.\n\n## Safety context (forked due-diligence checklist)\n**Safety 76/100** (raw 76 of 100 scored) — LOWER RISK PROFILE — passes most checks; still verify the flagged items yourself.\nPrice $0.9997 (24h -0.0%, 30d 0.0%) · market cap $69,350,061,209 · 24h volume $18,197,698,012 · 90d volatility 0% annualised · 90d max drawdown -0.1%\n\n## Position size\n**Size: $2,500 (25.0% of portfolio) ≈ 2,501 tokens · stop $0.9797 (−2.0%) · max loss at stop $50 · binding constraint: portfolio cap (25% in one name)**\n\n| Step | How | Value |\n|---|---|---|\n| Daily volatility | annualised 0.3% / √365 | 0.0% |\n| Stop distance | 2 × daily volatility, floored at 2%, capped at 60% | 2.0% |\n| Risk budget | portfolio $10,000 × 1.00% risk | $100 |\n| Raw size (volatility rule) | risk budget / stop distance | $5,000 |\n| Checklist haircut | safety ≥ 70 — full size | $5,000 |\n| Liquidity cap | 1% of 24h volume $18,197,698,012 — you should be able to exit inside a day without being the market | $181,976,980 |\n| Portfolio cap | never more than 25% of the portfolio in a single long-tail token | $2,500 |\n\n## Backtest — fixed rules over the last 91 daily closes (2026-09-09 → 2026-12-08)\nStrategy: EMA(10/30) trend filter · volatility-targeted entries (target 60% annualised, min 20%) · trend exit + 15% hard stop · costs 0.25% fee + 0.30% slippage per side · start equity $10,000.\n\n| Metric | Strategy | Buy & hold |\n|---|---|---|\n| Total return | +0.0% | +0.0% |\n| Max drawdown | 0.0% | -0.1% |\n| End equity | $10,000 | $10,000 |\n| Closed trades | 0 (0 buys) | — |\n| Win rate | n/a | — |\n| Time in market | 0% | 100% |\n| Fees paid | $0.00 | — |\n| Slippage (modelled) | $0.00 | — |\n\n## Notes & caveats\n- The backtest is a rules check, not a promise: one fixed strategy, one 90-day window, decisions and fills at the daily close. Past rules performance does not predict future returns.\n- Costs are modelled at 0.25% fee + 0.30% slippage per side. Real long-tail execution can be worse, especially in thin pools — the sizer's liquidity cap exists for that reason.\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- A research and risk-planning aid, not investment advice.\n\n## Sources\n- CoinGecko coin profile: https://pro-api.coingecko.com/api/v3/coins/usd-coin?localization=false&tickers=true&market_data=true&community_data=true&developer_data=true&sparkline=false — fetched 2026-12-08T07:12:04.561Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=90 — fetched 2026-12-08T07:12:04.852Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-08T07:12:05.351Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/top_holders — fetched 2026-12-08T07:12:19.209Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=90 — fetched 2026-12-08T07:12:04.852Z (disk cache)\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    },
+    {
+      "kind": "trade-plan",
+      "generatedAt": "2026-12-08T07:12:35.620Z",
+      "subject": {
+        "id": "ava-ai",
+        "name": "Ava AI",
+        "symbol": "AVA",
+        "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump"
+      },
+      "params": {
+        "portfolioUsd": 10000,
+        "riskPct": 0.01
+      },
+      "safety": {
+        "score": 41,
+        "scoreOutOf": 100,
+        "safetyPct": 41,
+        "verdict": "HIGHER RISK PROFILE — multiple failed checks; treat with caution.",
+        "breakdown": {
+          "Market & liquidity": 15,
+          "Price behaviour": 5,
+          "Holder concentration": 6.3,
+          "Mint & freeze safety": 15,
+          "Community interest": 0
+        },
+        "weights": {
+          "Market & liquidity": 30,
+          "Price behaviour": 20,
+          "Holder concentration": 25,
+          "Mint & freeze safety": 15,
+          "Community interest": 10
+        }
+      },
+      "facts": {
+        "priceUsd": 0.00852958,
+        "volatility90d": 3.037390346611958,
+        "maxDrawdown90d": -0.5506639692440358,
+        "volume24hUsd": 6292660,
+        "marketCapUsd": 8522668,
+        "change24hPct": -4.49674,
+        "change30dPct": 35.52085,
+        "athChangePct": -97.42929,
+        "marketCapRank": 1142
+      },
+      "holderShares": {
+        "top1Share": 0.20035799999999998,
+        "top10Share": 0.7662760000000002,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 6,
+        "supplyRaw": "999189718225200",
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "fail",
+          "value": 8522668,
+          "detail": "< $100M — small-cap, high slippage risk.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 0.7383439082691007,
+          "detail": "73.83% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "warn",
+          "value": 16,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Annualised volatility (90d)",
+          "section": "Price behaviour",
+          "status": "fail",
+          "value": 3.037390346611958,
+          "detail": "304% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "Max drawdown (90d)",
+          "section": "Price behaviour",
+          "status": "warn",
+          "value": -0.5506639692440358,
+          "detail": "-55.1% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "30d price change",
+          "section": "Price behaviour",
+          "status": "info",
+          "value": 35.52085,
+          "detail": "+35.5% over 30 days (informational, not scored as good/bad).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "fail",
+          "value": 0.7662760000000002,
+          "detail": "76.6% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "warn",
+          "value": 0.20035799999999998,
+          "detail": "20.0% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — no one can mint new supply.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — holders cannot be frozen out of their tokens.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "fail",
+          "value": 6633,
+          "detail": "6,633 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sizer": {
+        "params": {
+          "portfolioUsd": 10000,
+          "riskPct": 0.01
+        },
+        "inputs": {
+          "priceUsd": 0.00852958,
+          "volatility90d": 3.037390346611958,
+          "volume24hUsd": 6292660,
+          "marketCapUsd": 8522668,
+          "safetyPct": 41
+        },
+        "steps": [
+          {
+            "label": "Daily volatility",
+            "detail": "annualised 303.7% / √365",
+            "value": 0.158984276966128,
+            "format": "pct"
+          },
+          {
+            "label": "Stop distance",
+            "detail": "2 × daily volatility, floored at 2%, capped at 60%",
+            "value": 0.317968553932256,
+            "format": "pct"
+          },
+          {
+            "label": "Risk budget",
+            "detail": "portfolio $10,000 × 1.00% risk",
+            "value": 100,
+            "format": "usd"
+          },
+          {
+            "label": "Raw size (volatility rule)",
+            "detail": "risk budget / stop distance",
+            "value": 314.4965084229847,
+            "format": "usd"
+          },
+          {
+            "label": "Checklist haircut",
+            "detail": "safety < 50 — quarter size",
+            "value": 78.62412710574617,
+            "format": "usd"
+          },
+          {
+            "label": "Liquidity cap",
+            "detail": "1% of 24h volume $6,292,660 — you should be able to exit inside a day without being the market",
+            "value": 62926.6,
+            "format": "usd"
+          },
+          {
+            "label": "Portfolio cap",
+            "detail": "never more than 25% of the portfolio in a single long-tail token",
+            "value": 2500,
+            "format": "usd"
+          }
+        ],
+        "caps": [
+          {
+            "name": "volatility rule × haircut",
+            "value": 78.62412710574617
+          },
+          {
+            "name": "liquidity cap (1% of 24h volume)",
+            "value": 62926.6
+          },
+          {
+            "name": "portfolio cap (25% in one name)",
+            "value": 2500
+          }
+        ],
+        "bindingCap": "volatility rule × haircut",
+        "haircut": {
+          "minSafety": 0,
+          "factor": 0.25,
+          "label": "safety < 50 — quarter size"
+        },
+        "result": {
+          "sizeUsd": 78.62412710574617,
+          "tokens": 9217.819295410345,
+          "stopPrice": 0.0058174417817505085,
+          "stopFrac": 0.317968553932256,
+          "maxLossAtStop": 25,
+          "sizeShareOfPortfolio": 0.007862412710574617,
+          "sizeShareOfVolume24h": 0.000012494577349760859
+        }
+      },
+      "backtest": {
+        "params": {
+          "startEquity": 10000,
+          "emaFast": 10,
+          "emaSlow": 30,
+          "volWindow": 20,
+          "targetVol": 0.6,
+          "minVol": 0.2,
+          "stopLoss": 0.15,
+          "feeRate": 0.0025,
+          "slippageRate": 0.003
+        },
+        "window": {
+          "from": "2026-10-08",
+          "to": "2026-12-08",
+          "days": 62,
+          "closesTotal": 91
+        },
+        "metrics": {
+          "startEquity": 10000,
+          "endEquity": 9059.956510386148,
+          "totalReturn": -0.09400434896138521,
+          "buyHoldReturn": -0.09246418248105504,
+          "maxDrawdown": -0.09400434896138521,
+          "buyHoldMaxDrawdown": -0.5506639692440358,
+          "trades": 2,
+          "buys": 3,
+          "wins": 0,
+          "winRate": 0,
+          "exposurePct": 0.08064516129032258,
+          "feesPaid": 22.506528672583755,
+          "slippagePaid": 27.0078344071005,
+          "openAtEnd": {
+            "day": "2026-12-08",
+            "price": 0.008501144834733309,
+            "markedPrice": 0.008501144834733309
+          }
+        },
+        "trades": [
+          {
+            "side": "buy",
+            "day": "2026-11-30",
+            "price": 0.006957933145547356,
+            "tokens": 488846.43366065563,
+            "notional": 3420.1717484666588,
+            "cost": 18.810944616566623,
+            "volAtEntry": 1.754297866091063,
+            "fraction": 0.3420171748466659
+          },
+          {
+            "side": "sell",
+            "day": "2026-12-03",
+            "price": 0.006332811389139911,
+            "tokens": 488846.43366065563,
+            "notional": 3095.772262626628,
+            "cost": 17.026747444446457,
+            "reason": "trend exit (EMA10 < EMA30)",
+            "pnl": -341.4262332844769,
+            "returnPct": -0.09982721874641122
+          },
+          {
+            "side": "buy",
+            "day": "2026-12-06",
+            "price": 0.01627234452069334,
+            "tokens": 67624.77280665327,
+            "notional": 1106.4993476555821,
+            "cost": 6.085746412105702,
+            "volAtEntry": 5.237367986079605,
+            "fraction": 0.11456136013255881
+          },
+          {
+            "side": "sell",
+            "day": "2026-12-07",
+            "price": 0.0076225471012903515,
+            "tokens": 67624.77280665327,
+            "notional": 515.4730159327735,
+            "cost": 2.835101587630254,
+            "reason": "hard stop (−15% from entry)",
+            "pnl": -593.8614333104389,
+            "returnPct": -0.5367029222102072
+          },
+          {
+            "side": "buy",
+            "day": "2026-12-08",
+            "price": 0.008501144834733309,
+            "tokens": 101155.70173789424,
+            "notional": 864.6950943518581,
+            "cost": 4.755823018935219,
+            "volAtEntry": 6.289878866630768,
+            "fraction": 0.09539134420904923
+          }
+        ],
+        "curve": [
+          {
+            "day": "2026-09-09",
+            "equity": 10000,
+            "hold": 8709.628744203053
+          },
+          {
+            "day": "2026-09-10",
+            "equity": 10000,
+            "hold": 8373.388873471367
+          },
+          {
+            "day": "2026-09-11",
+            "equity": 10000,
+            "hold": 9216.977228758113
+          },
+          {
+            "day": "2026-09-12",
+            "equity": 10000,
+            "hold": 9356.185639831852
+          },
+          {
+            "day": "2026-09-13",
+            "equity": 10000,
+            "hold": 9551.889557260958
+          },
+          {
+            "day": "2026-09-14",
+            "equity": 10000,
+            "hold": 11232.9274468963
+          },
+          {
+            "day": "2026-09-15",
+            "equity": 10000,
+            "hold": 10982.88051225805
+          },
+          {
+            "day": "2026-09-16",
+            "equity": 10000,
+            "hold": 10094.198791625166
+          },
+          {
+            "day": "2026-09-17",
+            "equity": 10000,
+            "hold": 10194.04395632427
+          },
+          {
+            "day": "2026-09-18",
+            "equity": 10000,
+            "hold": 10148.667372665761
+          },
+          {
+            "day": "2026-09-19",
+            "equity": 10000,
+            "hold": 10473.246765060476
+          },
+          {
+            "day": "2026-09-20",
+            "equity": 10000,
+            "hold": 12141.808177636258
+          },
+          {
+            "day": "2026-09-21",
+            "equity": 10000,
+            "hold": 11709.870359851671
+          },
+          {
+            "day": "2026-09-22",
+            "equity": 10000,
+            "hold": 10870.584292186535
+          },
+          {
+            "day": "2026-09-23",
+            "equity": 10000,
+            "hold": 10380.82291153737
+          },
+          {
+            "day": "2026-09-24",
+            "equity": 10000,
+            "hold": 10447.987337128983
+          },
+          {
+            "day": "2026-09-25",
+            "equity": 10000,
+            "hold": 10371.69910273799
+          },
+          {
+            "day": "2026-09-26",
+            "equity": 10000,
+            "hold": 10985.471762818108
+          },
+          {
+            "day": "2026-09-27",
+            "equity": 10000,
+            "hold": 10499.521217382824
+          },
+          {
+            "day": "2026-09-28",
+            "equity": 10000,
+            "hold": 10780.173623465185
+          },
+          {
+            "day": "2026-09-29",
+            "equity": 10000,
+            "hold": 10544.252240218835
+          },
+          {
+            "day": "2026-09-30",
+            "equity": 10000,
+            "hold": 10142.41096953559
+          },
+          {
+            "day": "2026-10-01",
+            "equity": 10000,
+            "hold": 10546.557480847276
+          },
+          {
+            "day": "2026-10-02",
+            "equity": 10000,
+            "hold": 10625.485086739936
+          },
+          {
+            "day": "2026-10-03",
+            "equity": 10000,
+            "hold": 9721.595863933306
+          },
+          {
+            "day": "2026-10-04",
+            "equity": 10000,
+            "hold": 10267.468217664245
+          },
+          {
+            "day": "2026-10-05",
+            "equity": 10000,
+            "hold": 10069.410560314234
+          },
+          {
+            "day": "2026-10-06",
+            "equity": 10000,
+            "hold": 9922.33015357624
+          },
+          {
+            "day": "2026-10-07",
+            "equity": 10000,
+            "hold": 9843.507897575155
+          },
+          {
+            "day": "2026-10-08",
+            "equity": 10000,
+            "hold": 10000
+          },
+          {
+            "day": "2026-10-09",
+            "equity": 10000,
+            "hold": 9215.102832457473
+          },
+          {
+            "day": "2026-10-10",
+            "equity": 10000,
+            "hold": 9439.917717212547
+          },
+          {
+            "day": "2026-10-11",
+            "equity": 10000,
+            "hold": 9029.74682457852
+          },
+          {
+            "day": "2026-10-12",
+            "equity": 10000,
+            "hold": 8673.433480014126
+          },
+          {
+            "day": "2026-10-13",
+            "equity": 10000,
+            "hold": 8342.184643837383
+          },
+          {
+            "day": "2026-10-14",
+            "equity": 10000,
+            "hold": 8115.806402947582
+          },
+          {
+            "day": "2026-10-15",
+            "equity": 10000,
+            "hold": 8007.736150435001
+          },
+          {
+            "day": "2026-10-16",
+            "equity": 10000,
+            "hold": 7850.540925869806
+          },
+          {
+            "day": "2026-10-17",
+            "equity": 10000,
+            "hold": 7796.936224666482
+          },
+          {
+            "day": "2026-10-18",
+            "equity": 10000,
+            "hold": 7395.541304812602
+          },
+          {
+            "day": "2026-10-19",
+            "equity": 10000,
+            "hold": 7918.2972249456425
+          },
+          {
+            "day": "2026-10-20",
+            "equity": 10000,
+            "hold": 8097.554306247858
+          },
+          {
+            "day": "2026-10-21",
+            "equity": 10000,
+            "hold": 8647.765989151934
+          },
+          {
+            "day": "2026-10-22",
+            "equity": 10000,
+            "hold": 8207.69910981427
+          },
+          {
+            "day": "2026-10-23",
+            "equity": 10000,
+            "hold": 7821.650957022539
+          },
+          {
+            "day": "2026-10-24",
+            "equity": 10000,
+            "hold": 7871.387638155804
+          },
+          {
+            "day": "2026-10-25",
+            "equity": 10000,
+            "hold": 7722.386051163238
+          },
+          {
+            "day": "2026-10-26",
+            "equity": 10000,
+            "hold": 7743.004908223198
+          },
+          {
+            "day": "2026-10-27",
+            "equity": 10000,
+            "hold": 7797.44657387694
+          },
+          {
+            "day": "2026-10-28",
+            "equity": 10000,
+            "hold": 7969.265665425297
+          },
+          {
+            "day": "2026-10-29",
+            "equity": 10000,
+            "hold": 7153.245083042796
+          },
+          {
+            "day": "2026-10-30",
+            "equity": 10000,
+            "hold": 6888.228494284419
+          },
+          {
+            "day": "2026-10-31",
+            "equity": 10000,
+            "hold": 7309.395776486555
+          },
+          {
+            "day": "2026-11-01",
+            "equity": 10000,
+            "hold": 7489.466155623963
+          },
+          {
+            "day": "2026-11-02",
+            "equity": 10000,
+            "hold": 7255.904355747178
+          },
+          {
+            "day": "2026-11-03",
+            "equity": 10000,
+            "hold": 7193.919180560181
+          },
+          {
+            "day": "2026-11-04",
+            "equity": 10000,
+            "hold": 7214.209469632327
+          },
+          {
+            "day": "2026-11-05",
+            "equity": 10000,
+            "hold": 6693.675905451235
+          },
+          {
+            "day": "2026-11-06",
+            "equity": 10000,
+            "hold": 6955.893753476042
+          },
+          {
+            "day": "2026-11-07",
+            "equity": 10000,
+            "hold": 6721.381289618783
+          },
+          {
+            "day": "2026-11-08",
+            "equity": 10000,
+            "hold": 6157.319756035365
+          },
+          {
+            "day": "2026-11-09",
+            "equity": 10000,
+            "hold": 6687.464075087689
+          },
+          {
+            "day": "2026-11-10",
+            "equity": 10000,
+            "hold": 6442.646886944649
+          },
+          {
+            "day": "2026-11-11",
+            "equity": 10000,
+            "hold": 6333.904774247372
+          },
+          {
+            "day": "2026-11-12",
+            "equity": 10000,
+            "hold": 6353.346702707504
+          },
+          {
+            "day": "2026-11-13",
+            "equity": 10000,
+            "hold": 6642.5479924883675
+          },
+          {
+            "day": "2026-11-14",
+            "equity": 10000,
+            "hold": 6170.643705687003
+          },
+          {
+            "day": "2026-11-15",
+            "equity": 10000,
+            "hold": 6471.799561893715
+          },
+          {
+            "day": "2026-11-16",
+            "equity": 10000,
+            "hold": 6328.245876734391
+          },
+          {
+            "day": "2026-11-17",
+            "equity": 10000,
+            "hold": 6524.750645373759
+          },
+          {
+            "day": "2026-11-18",
+            "equity": 10000,
+            "hold": 6514.544473927246
+          },
+          {
+            "day": "2026-11-19",
+            "equity": 10000,
+            "hold": 6261.248073485349
+          },
+          {
+            "day": "2026-11-20",
+            "equity": 10000,
+            "hold": 5680.344321307822
+          },
+          {
+            "day": "2026-11-21",
+            "equity": 10000,
+            "hold": 5851.129746539854
+          },
+          {
+            "day": "2026-11-22",
+            "equity": 10000,
+            "hold": 6173.609826045024
+          },
+          {
+            "day": "2026-11-23",
+            "equity": 10000,
+            "hold": 7967.684795826869
+          },
+          {
+            "day": "2026-11-24",
+            "equity": 10000,
+            "hold": 8284.347496657048
+          },
+          {
+            "day": "2026-11-25",
+            "equity": 10000,
+            "hold": 6577.70805597164
+          },
+          {
+            "day": "2026-11-26",
+            "equity": 10000,
+            "hold": 6902.615109342377
+          },
+          {
+            "day": "2026-11-27",
+            "equity": 10000,
+            "hold": 7002.314384971583
+          },
+          {
+            "day": "2026-11-28",
+            "equity": 10000,
+            "hold": 6681.861159581336
+          },
+          {
+            "day": "2026-11-29",
+            "equity": 10000,
+            "hold": 7400.333511390155
+          },
+          {
+            "day": "2026-11-30",
+            "equity": 9981.189055383435,
+            "hold": 7427.9096148166955
+          },
+          {
+            "day": "2026-12-01",
+            "equity": 9926.399783250396,
+            "hold": 7308.260514137598
+          },
+          {
+            "day": "2026-12-02",
+            "equity": 9836.46385150423,
+            "hold": 7111.857953321739
+          },
+          {
+            "day": "2026-12-03",
+            "equity": 9658.573766715523,
+            "hold": 6760.563751078208
+          },
+          {
+            "day": "2026-12-04",
+            "equity": 9658.573766715523,
+            "hold": 5455.751892739383
+          },
+          {
+            "day": "2026-12-05",
+            "equity": 9658.573766715523,
+            "hold": 5609.340470209249
+          },
+          {
+            "day": "2026-12-06",
+            "equity": 9652.488020303415,
+            "hold": 17371.466754925175
+          },
+          {
+            "day": "2026-12-07",
+            "equity": 9064.712333405083,
+            "hold": 8137.415194812665
+          },
+          {
+            "day": "2026-12-08",
+            "equity": 9059.956510386148,
+            "hold": 9075.358175189449
+          }
+        ]
+      },
+      "series": {
+        "days": 91,
+        "from": "2026-09-09",
+        "to": "2026-12-08"
+      },
+      "sources": [
+        {
+          "label": "CoinGecko coin profile",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/ava-ai?localization=false&tickers=true&market_data=true&community_data=true&developer_data=true&sparkline=false",
+          "fetchedAt": "2026-12-08T07:12:20.780Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/ava-ai/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-08T07:12:21.244Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-08T07:12:21.919Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump/top_holders",
+          "fetchedAt": "2026-12-08T07:12:35.613Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/ava-ai/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-08T07:12:21.244Z",
+          "fromCache": true
+        }
+      ],
+      "notes": [
+        "The backtest is a rules check, not a promise: one fixed strategy, one 90-day window, decisions and fills at the daily close. Past rules performance does not predict future returns.",
+        "Costs are modelled at 0.25% fee + 0.30% slippage per side. Real long-tail execution can be worse, especially in thin pools — the sizer's liquidity cap exists for that reason.",
+        "Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.",
+        "A research and risk-planning aid, not investment advice."
+      ],
+      "markdown": "# Trade Plan — Ava AI (AVA)\n\nGenerated: 2026-12-08T07:12:35.620Z\nSolana mint: `DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump`\nCoinGecko id: `ava-ai` · market-cap rank #1142\nPlan inputs: portfolio $10,000, risk 1.00% per trade.\n\n## Safety context (forked due-diligence checklist)\n**Safety 41/100** (raw 41 of 100 scored) — HIGHER RISK PROFILE — multiple failed checks; treat with caution.\nPrice $0.008530 (24h -4.5%, 30d 35.5%) · market cap $8,522,668 · 24h volume $6,292,660 · 90d volatility 304% annualised · 90d max drawdown -55.1%\n\n## Position size\n**Size: $78.62 (0.8% of portfolio) ≈ 9,218 tokens · stop $0.005817 (−31.8%) · max loss at stop $25 · binding constraint: volatility rule × haircut**\n\n| Step | How | Value |\n|---|---|---|\n| Daily volatility | annualised 303.7% / √365 | 15.9% |\n| Stop distance | 2 × daily volatility, floored at 2%, capped at 60% | 31.8% |\n| Risk budget | portfolio $10,000 × 1.00% risk | $100 |\n| Raw size (volatility rule) | risk budget / stop distance | $314.5 |\n| Checklist haircut | safety < 50 — quarter size | $78.62 |\n| Liquidity cap | 1% of 24h volume $6,292,660 — you should be able to exit inside a day without being the market | $62,927 |\n| Portfolio cap | never more than 25% of the portfolio in a single long-tail token | $2,500 |\n\n## Backtest — fixed rules over the last 91 daily closes (2026-09-09 → 2026-12-08)\nStrategy: EMA(10/30) trend filter · volatility-targeted entries (target 60% annualised, min 20%) · trend exit + 15% hard stop · costs 0.25% fee + 0.30% slippage per side · start equity $10,000.\n\n| Metric | Strategy | Buy & hold |\n|---|---|---|\n| Total return | -9.4% | -9.2% |\n| Max drawdown | -9.4% | -55.1% |\n| End equity | $9,060 | $9,075 |\n| Closed trades | 2 (3 buys) | — |\n| Win rate | 0% | — |\n| Time in market | 8% | 100% |\n| Fees paid | $22.51 | — |\n| Slippage (modelled) | $27.01 | — |\n\nPosition still open at window end (entered 2026-12-08 at $0.008501, marked at $0.008501) — not counted in the win rate.\n\n### Trade log\n| Side | Day | Price | Notional | Cost | Exit reason / PnL |\n|---|---|---|---|---|---|\n| BUY | 2026-11-30 | $0.006958 | $3,420 | $18.81 | vol-target entry, 34% of equity |\n| SELL | 2026-12-03 | $0.006333 | $3,096 | $17.03 | trend exit (EMA10 < EMA30) · PnL $-341.43 (-10.0%) |\n| BUY | 2026-12-06 | $0.01627 | $1,106 | $6.09 | vol-target entry, 11% of equity |\n| SELL | 2026-12-07 | $0.007623 | $515.47 | $2.84 | hard stop (−15% from entry) · PnL $-593.86 (-53.7%) |\n| BUY | 2026-12-08 | $0.008501 | $864.7 | $4.76 | vol-target entry, 10% of equity |\n\n## Notes & caveats\n- The backtest is a rules check, not a promise: one fixed strategy, one 90-day window, decisions and fills at the daily close. Past rules performance does not predict future returns.\n- Costs are modelled at 0.25% fee + 0.30% slippage per side. Real long-tail execution can be worse, especially in thin pools — the sizer's liquidity cap exists for that reason.\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- A research and risk-planning aid, not investment advice.\n\n## Sources\n- CoinGecko coin profile: https://pro-api.coingecko.com/api/v3/coins/ava-ai?localization=false&tickers=true&market_data=true&community_data=true&developer_data=true&sparkline=false — fetched 2026-12-08T07:12:20.780Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/ava-ai/market_chart?vs_currency=usd&days=90 — fetched 2026-12-08T07:12:21.244Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-08T07:12:21.919Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump/top_holders — fetched 2026-12-08T07:12:35.613Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/ava-ai/market_chart?vs_currency=usd&days=90 — fetched 2026-12-08T07:12:21.244Z (disk cache)\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    },
+    {
+      "kind": "trade-plan",
+      "generatedAt": "2026-12-08T07:12:52.290Z",
+      "subject": {
+        "id": "stonk-3",
+        "name": "STONK",
+        "symbol": "STONK",
+        "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
+      },
+      "params": {
+        "portfolioUsd": 10000,
+        "riskPct": 0.01
+      },
+      "safety": {
+        "score": 60,
+        "scoreOutOf": 100,
+        "safetyPct": 60,
+        "verdict": "MIXED PROFILE — material risks flagged below; deeper manual review warranted.",
+        "breakdown": {
+          "Market & liquidity": 20,
+          "Price behaviour": 0,
+          "Holder concentration": 25,
+          "Mint & freeze safety": 15,
+          "Community interest": 0
+        },
+        "weights": {
+          "Market & liquidity": 30,
+          "Price behaviour": 20,
+          "Holder concentration": 25,
+          "Mint & freeze safety": 15,
+          "Community interest": 10
+        }
+      },
+      "facts": {
+        "priceUsd": 0.052318,
+        "volatility90d": 2.907046556195229,
+        "maxDrawdown90d": -0.9154572898890944,
+        "volume24hUsd": 4985727,
+        "marketCapUsd": 39719084,
+        "change24hPct": 7.91837,
+        "change30dPct": -28.1966,
+        "athChangePct": -86.96288,
+        "marketCapRank": 428
+      },
+      "holderShares": {
+        "top1Share": 0.058663999999999994,
+        "top10Share": 0.21007199999999998,
+        "top20Share": null,
+        "accountsSeen": 10,
+        "source": "coingecko-onchain"
+      },
+      "mintInfo": {
+        "decimals": 9,
+        "supplyRaw": "759169943301340953",
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "checks": [
+        {
+          "name": "Market capitalisation",
+          "section": "Market & liquidity",
+          "status": "fail",
+          "value": 39719084,
+          "detail": "< $100M — small-cap, high slippage risk.",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "24h volume / market cap",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 0.1255247225741661,
+          "detail": "12.55% daily turnover (pass ≥ 5%, warn ≥ 1%).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Listed markets (tickers)",
+          "section": "Market & liquidity",
+          "status": "pass",
+          "value": 59,
+          "detail": "Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).",
+          "source": "CoinGecko tickers"
+        },
+        {
+          "name": "Annualised volatility (90d)",
+          "section": "Price behaviour",
+          "status": "fail",
+          "value": 2.907046556195229,
+          "detail": "291% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "Max drawdown (90d)",
+          "section": "Price behaviour",
+          "status": "fail",
+          "value": -0.9154572898890944,
+          "detail": "-91.5% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).",
+          "source": "CoinGecko market_chart, 90d daily prices"
+        },
+        {
+          "name": "30d price change",
+          "section": "Price behaviour",
+          "status": "info",
+          "value": -28.1966,
+          "detail": "-28.2% over 30 days (informational, not scored as good/bad).",
+          "source": "CoinGecko coin data (market_data)"
+        },
+        {
+          "name": "Top-10 accounts share of supply",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.21007199999999998,
+          "detail": "21.0% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Largest account share",
+          "section": "Holder concentration",
+          "status": "pass",
+          "value": 0.058663999999999994,
+          "detail": "5.9% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.",
+          "source": "Solana RPC getTokenLargestAccounts"
+        },
+        {
+          "name": "Mint authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — no one can mint new supply.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "Freeze authority",
+          "section": "Mint & freeze safety",
+          "status": "pass",
+          "value": null,
+          "detail": "Renounced — holders cannot be frozen out of their tokens.",
+          "source": "Solana RPC getAccountInfo (mint)"
+        },
+        {
+          "name": "CoinGecko watchlist users",
+          "section": "Community interest",
+          "status": "fail",
+          "value": 7214,
+          "detail": "7,214 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).",
+          "source": "CoinGecko coin data"
+        },
+        {
+          "name": "CoinGecko sentiment votes (up)",
+          "section": "Community interest",
+          "status": "info",
+          "value": 100,
+          "detail": "100% of CoinGecko votes are positive (informational — vote counts can be small).",
+          "source": "CoinGecko coin data"
+        }
+      ],
+      "sizer": {
+        "params": {
+          "portfolioUsd": 10000,
+          "riskPct": 0.01
+        },
+        "inputs": {
+          "priceUsd": 0.052318,
+          "volatility90d": 2.907046556195229,
+          "volume24hUsd": 4985727,
+          "marketCapUsd": 39719084,
+          "safetyPct": 60
+        },
+        "steps": [
+          {
+            "label": "Daily volatility",
+            "detail": "annualised 290.7% / √365",
+            "value": 0.15216177115960788,
+            "format": "pct"
+          },
+          {
+            "label": "Stop distance",
+            "detail": "2 × daily volatility, floored at 2%, capped at 60%",
+            "value": 0.30432354231921577,
+            "format": "pct"
+          },
+          {
+            "label": "Risk budget",
+            "detail": "portfolio $10,000 × 1.00% risk",
+            "value": 100,
+            "format": "usd"
+          },
+          {
+            "label": "Raw size (volatility rule)",
+            "detail": "risk budget / stop distance",
+            "value": 328.5976472208202,
+            "format": "usd"
+          },
+          {
+            "label": "Checklist haircut",
+            "detail": "safety 50–69 — half size",
+            "value": 164.2988236104101,
+            "format": "usd"
+          },
+          {
+            "label": "Liquidity cap",
+            "detail": "1% of 24h volume $4,985,727 — you should be able to exit inside a day without being the market",
+            "value": 49857.270000000004,
+            "format": "usd"
+          },
+          {
+            "label": "Portfolio cap",
+            "detail": "never more than 25% of the portfolio in a single long-tail token",
+            "value": 2500,
+            "format": "usd"
+          }
+        ],
+        "caps": [
+          {
+            "name": "volatility rule × haircut",
+            "value": 164.2988236104101
+          },
+          {
+            "name": "liquidity cap (1% of 24h volume)",
+            "value": 49857.270000000004
+          },
+          {
+            "name": "portfolio cap (25% in one name)",
+            "value": 2500
+          }
+        ],
+        "bindingCap": "volatility rule × haircut",
+        "haircut": {
+          "minSafety": 50,
+          "factor": 0.5,
+          "label": "safety 50–69 — half size"
+        },
+        "result": {
+          "sizeUsd": 164.2988236104101,
+          "tokens": 3140.3880807830974,
+          "stopPrice": 0.03639640091294327,
+          "stopFrac": 0.30432354231921577,
+          "maxLossAtStop": 50.00000000000001,
+          "sizeShareOfPortfolio": 0.01642988236104101,
+          "sizeShareOfVolume24h": 0.00003295383473872719
+        }
+      },
+      "backtest": {
+        "params": {
+          "startEquity": 10000,
+          "emaFast": 10,
+          "emaSlow": 30,
+          "volWindow": 20,
+          "targetVol": 0.6,
+          "minVol": 0.2,
+          "stopLoss": 0.15,
+          "feeRate": 0.0025,
+          "slippageRate": 0.003
+        },
+        "window": {
+          "from": "2026-10-08",
+          "to": "2026-12-08",
+          "days": 62,
+          "closesTotal": 91
+        },
+        "metrics": {
+          "startEquity": 10000,
+          "endEquity": 10000,
+          "totalReturn": 0,
+          "buyHoldReturn": -0.6553171011754837,
+          "maxDrawdown": 0,
+          "buyHoldMaxDrawdown": -0.9154572898890944,
+          "trades": 0,
+          "buys": 0,
+          "wins": 0,
+          "winRate": null,
+          "exposurePct": 0,
+          "feesPaid": 0,
+          "slippagePaid": 0,
+          "openAtEnd": null
+        },
+        "trades": [],
+        "curve": [
+          {
+            "day": "2026-09-09",
+            "equity": 10000,
+            "hold": 13671.903020994685
+          },
+          {
+            "day": "2026-09-10",
+            "equity": 10000,
+            "hold": 13230.28732325021
+          },
+          {
+            "day": "2026-09-11",
+            "equity": 10000,
+            "hold": 20525.904655384365
+          },
+          {
+            "day": "2026-09-12",
+            "equity": 10000,
+            "hold": 19060.10266227468
+          },
+          {
+            "day": "2026-09-13",
+            "equity": 10000,
+            "hold": 14155.963032913407
+          },
+          {
+            "day": "2026-09-14",
+            "equity": 10000,
+            "hold": 13985.497190851896
+          },
+          {
+            "day": "2026-09-15",
+            "equity": 10000,
+            "hold": 11083.371918392371
+          },
+          {
+            "day": "2026-09-16",
+            "equity": 10000,
+            "hold": 12854.098723525582
+          },
+          {
+            "day": "2026-09-17",
+            "equity": 10000,
+            "hold": 15460.764513239747
+          },
+          {
+            "day": "2026-09-18",
+            "equity": 10000,
+            "hold": 16375.81963344059
+          },
+          {
+            "day": "2026-09-19",
+            "equity": 10000,
+            "hold": 18963.558571710942
+          },
+          {
+            "day": "2026-09-20",
+            "equity": 10000,
+            "hold": 22471.527570716615
+          },
+          {
+            "day": "2026-09-21",
+            "equity": 10000,
+            "hold": 23685.586843411973
+          },
+          {
+            "day": "2026-09-22",
+            "equity": 10000,
+            "hold": 19651.131427538527
+          },
+          {
+            "day": "2026-09-23",
+            "equity": 10000,
+            "hold": 21062.334967345905
+          },
+          {
+            "day": "2026-09-24",
+            "equity": 10000,
+            "hold": 23032.830326288775
+          },
+          {
+            "day": "2026-09-25",
+            "equity": 10000,
+            "hold": 20046.28042905288
+          },
+          {
+            "day": "2026-09-26",
+            "equity": 10000,
+            "hold": 18350.239780571
+          },
+          {
+            "day": "2026-09-27",
+            "equity": 10000,
+            "hold": 16772.69037250421
+          },
+          {
+            "day": "2026-09-28",
+            "equity": 10000,
+            "hold": 15788.823196167383
+          },
+          {
+            "day": "2026-09-29",
+            "equity": 10000,
+            "hold": 18250.970615856462
+          },
+          {
+            "day": "2026-09-30",
+            "equity": 10000,
+            "hold": 16004.10527472742
+          },
+          {
+            "day": "2026-10-01",
+            "equity": 10000,
+            "hold": 16477.920431612398
+          },
+          {
+            "day": "2026-10-02",
+            "equity": 10000,
+            "hold": 15259.37853093601
+          },
+          {
+            "day": "2026-10-03",
+            "equity": 10000,
+            "hold": 13519.465656518443
+          },
+          {
+            "day": "2026-10-04",
+            "equity": 10000,
+            "hold": 14422.850083819618
+          },
+          {
+            "day": "2026-10-05",
+            "equity": 10000,
+            "hold": 12454.26552642563
+          },
+          {
+            "day": "2026-10-06",
+            "equity": 10000,
+            "hold": 13925.016699059006
+          },
+          {
+            "day": "2026-10-07",
+            "equity": 10000,
+            "hold": 10819.350345445424
+          },
+          {
+            "day": "2026-10-08",
+            "equity": 10000,
+            "hold": 10000
+          },
+          {
+            "day": "2026-10-09",
+            "equity": 10000,
+            "hold": 9246.172342120839
+          },
+          {
+            "day": "2026-10-10",
+            "equity": 10000,
+            "hold": 9164.939140157252
+          },
+          {
+            "day": "2026-10-11",
+            "equity": 10000,
+            "hold": 9695.5048648537
+          },
+          {
+            "day": "2026-10-12",
+            "equity": 10000,
+            "hold": 8996.240166844687
+          },
+          {
+            "day": "2026-10-13",
+            "equity": 10000,
+            "hold": 8186.648249009635
+          },
+          {
+            "day": "2026-10-14",
+            "equity": 10000,
+            "hold": 7440.4668741492105
+          },
+          {
+            "day": "2026-10-15",
+            "equity": 10000,
+            "hold": 8130.3542248704925
+          },
+          {
+            "day": "2026-10-16",
+            "equity": 10000,
+            "hold": 7484.912510561493
+          },
+          {
+            "day": "2026-10-17",
+            "equity": 10000,
+            "hold": 7107.482845728296
+          },
+          {
+            "day": "2026-10-18",
+            "equity": 10000,
+            "hold": 6558.330610866959
+          },
+          {
+            "day": "2026-10-19",
+            "equity": 10000,
+            "hold": 7509.270970010732
+          },
+          {
+            "day": "2026-10-20",
+            "equity": 10000,
+            "hold": 8583.67607081371
+          },
+          {
+            "day": "2026-10-21",
+            "equity": 10000,
+            "hold": 8538.731595732657
+          },
+          {
+            "day": "2026-10-22",
+            "equity": 10000,
+            "hold": 7509.64122660969
+          },
+          {
+            "day": "2026-10-23",
+            "equity": 10000,
+            "hold": 7650.908748465403
+          },
+          {
+            "day": "2026-10-24",
+            "equity": 10000,
+            "hold": 7058.0110778699045
+          },
+          {
+            "day": "2026-10-25",
+            "equity": 10000,
+            "hold": 8748.53643526146
+          },
+          {
+            "day": "2026-10-26",
+            "equity": 10000,
+            "hold": 8354.859306527725
+          },
+          {
+            "day": "2026-10-27",
+            "equity": 10000,
+            "hold": 10036.773262342076
+          },
+          {
+            "day": "2026-10-28",
+            "equity": 10000,
+            "hold": 10167.062303275443
+          },
+          {
+            "day": "2026-10-29",
+            "equity": 10000,
+            "hold": 8551.089235616582
+          },
+          {
+            "day": "2026-10-30",
+            "equity": 10000,
+            "hold": 8767.695117001476
+          },
+          {
+            "day": "2026-10-31",
+            "equity": 10000,
+            "hold": 8243.381844956042
+          },
+          {
+            "day": "2026-11-01",
+            "equity": 10000,
+            "hold": 7893.146975504621
+          },
+          {
+            "day": "2026-11-02",
+            "equity": 10000,
+            "hold": 7043.8293076079935
+          },
+          {
+            "day": "2026-11-03",
+            "equity": 10000,
+            "hold": 7921.716367080615
+          },
+          {
+            "day": "2026-11-04",
+            "equity": 10000,
+            "hold": 8500.564385111114
+          },
+          {
+            "day": "2026-11-05",
+            "equity": 10000,
+            "hold": 7190.3959888092395
+          },
+          {
+            "day": "2026-11-06",
+            "equity": 10000,
+            "hold": 6634.872204673165
+          },
+          {
+            "day": "2026-11-07",
+            "equity": 10000,
+            "hold": 4645.137274153459
+          },
+          {
+            "day": "2026-11-08",
+            "equity": 10000,
+            "hold": 2883.9196938731816
+          },
+          {
+            "day": "2026-11-09",
+            "equity": 10000,
+            "hold": 3557.9306562777833
+          },
+          {
+            "day": "2026-11-10",
+            "equity": 10000,
+            "hold": 3358.053938046752
+          },
+          {
+            "day": "2026-11-11",
+            "equity": 10000,
+            "hold": 3062.384395000321
+          },
+          {
+            "day": "2026-11-12",
+            "equity": 10000,
+            "hold": 2852.857850411658
+          },
+          {
+            "day": "2026-11-13",
+            "equity": 10000,
+            "hold": 3005.7494459240693
+          },
+          {
+            "day": "2026-11-14",
+            "equity": 10000,
+            "hold": 2466.618320829039
+          },
+          {
+            "day": "2026-11-15",
+            "equity": 10000,
+            "hold": 2873.2409244755468
+          },
+          {
+            "day": "2026-11-16",
+            "equity": 10000,
+            "hold": 2735.852218149866
+          },
+          {
+            "day": "2026-11-17",
+            "equity": 10000,
+            "hold": 2947.3110118980267
+          },
+          {
+            "day": "2026-11-18",
+            "equity": 10000,
+            "hold": 2668.690843725805
+          },
+          {
+            "day": "2026-11-19",
+            "equity": 10000,
+            "hold": 2510.8455763855586
+          },
+          {
+            "day": "2026-11-20",
+            "equity": 10000,
+            "hold": 2187.437072589229
+          },
+          {
+            "day": "2026-11-21",
+            "equity": 10000,
+            "hold": 2265.665886939932
+          },
+          {
+            "day": "2026-11-22",
+            "equity": 10000,
+            "hold": 2333.966484724183
+          },
+          {
+            "day": "2026-11-23",
+            "equity": 10000,
+            "hold": 2404.178475111958
+          },
+          {
+            "day": "2026-11-24",
+            "equity": 10000,
+            "hold": 2122.4479305069863
+          },
+          {
+            "day": "2026-11-25",
+            "equity": 10000,
+            "hold": 2002.443702309259
+          },
+          {
+            "day": "2026-11-26",
+            "equity": 10000,
+            "hold": 2082.058912964732
+          },
+          {
+            "day": "2026-11-27",
+            "equity": 10000,
+            "hold": 2116.143544807979
+          },
+          {
+            "day": "2026-11-28",
+            "equity": 10000,
+            "hold": 2069.2815006062433
+          },
+          {
+            "day": "2026-11-29",
+            "equity": 10000,
+            "hold": 2092.7550628061913
+          },
+          {
+            "day": "2026-11-30",
+            "equity": 10000,
+            "hold": 2109.0401923618174
+          },
+          {
+            "day": "2026-12-01",
+            "equity": 10000,
+            "hold": 2495.0359529216507
+          },
+          {
+            "day": "2026-12-02",
+            "equity": 10000,
+            "hold": 4051.378473753812
+          },
+          {
+            "day": "2026-12-03",
+            "equity": 10000,
+            "hold": 3956.229527026539
+          },
+          {
+            "day": "2026-12-04",
+            "equity": 10000,
+            "hold": 2495.046428041983
+          },
+          {
+            "day": "2026-12-05",
+            "equity": 10000,
+            "hold": 3008.852009083614
+          },
+          {
+            "day": "2026-12-06",
+            "equity": 10000,
+            "hold": 3258.6950838254625
+          },
+          {
+            "day": "2026-12-07",
+            "equity": 10000,
+            "hold": 3155.4524077848478
+          },
+          {
+            "day": "2026-12-08",
+            "equity": 10000,
+            "hold": 3446.8289882451627
+          }
+        ]
+      },
+      "series": {
+        "days": 91,
+        "from": "2026-09-09",
+        "to": "2026-12-08"
+      },
+      "sources": [
+        {
+          "label": "CoinGecko coin profile",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/stonk-3?localization=false&tickers=true&market_data=true&community_data=true&developer_data=true&sparkline=false",
+          "fetchedAt": "2026-12-08T07:12:37.063Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/stonk-3/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-08T07:12:37.477Z",
+          "fromCache": false
+        },
+        {
+          "label": "Solana RPC getAccountInfo (mint)",
+          "url": "https://api.mainnet-beta.solana.com",
+          "fetchedAt": "2026-12-08T07:12:38.136Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko onchain top_holders",
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/top_holders",
+          "fetchedAt": "2026-12-08T07:12:52.283Z",
+          "fromCache": false
+        },
+        {
+          "label": "CoinGecko market_chart 90d",
+          "url": "https://pro-api.coingecko.com/api/v3/coins/stonk-3/market_chart?vs_currency=usd&days=90",
+          "fetchedAt": "2026-12-08T07:12:37.477Z",
+          "fromCache": true
+        }
+      ],
+      "notes": [
+        "The backtest is a rules check, not a promise: one fixed strategy, one 90-day window, decisions and fills at the daily close. Past rules performance does not predict future returns.",
+        "Costs are modelled at 0.25% fee + 0.30% slippage per side. Real long-tail execution can be worse, especially in thin pools — the sizer's liquidity cap exists for that reason.",
+        "Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.",
+        "A research and risk-planning aid, not investment advice."
+      ],
+      "markdown": "# Trade Plan — STONK (STONK)\n\nGenerated: 2026-12-08T07:12:52.290Z\nSolana mint: `6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx`\nCoinGecko id: `stonk-3` · market-cap rank #428\nPlan inputs: portfolio $10,000, risk 1.00% per trade.\n\n## Safety context (forked due-diligence checklist)\n**Safety 60/100** (raw 60 of 100 scored) — MIXED PROFILE — material risks flagged below; deeper manual review warranted.\nPrice $0.05232 (24h 7.9%, 30d -28.2%) · market cap $39,719,084 · 24h volume $4,985,727 · 90d volatility 291% annualised · 90d max drawdown -91.5%\n\n## Position size\n**Size: $164.3 (1.6% of portfolio) ≈ 3,140 tokens · stop $0.03640 (−30.4%) · max loss at stop $50 · binding constraint: volatility rule × haircut**\n\n| Step | How | Value |\n|---|---|---|\n| Daily volatility | annualised 290.7% / √365 | 15.2% |\n| Stop distance | 2 × daily volatility, floored at 2%, capped at 60% | 30.4% |\n| Risk budget | portfolio $10,000 × 1.00% risk | $100 |\n| Raw size (volatility rule) | risk budget / stop distance | $328.6 |\n| Checklist haircut | safety 50–69 — half size | $164.3 |\n| Liquidity cap | 1% of 24h volume $4,985,727 — you should be able to exit inside a day without being the market | $49,857 |\n| Portfolio cap | never more than 25% of the portfolio in a single long-tail token | $2,500 |\n\n## Backtest — fixed rules over the last 91 daily closes (2026-09-09 → 2026-12-08)\nStrategy: EMA(10/30) trend filter · volatility-targeted entries (target 60% annualised, min 20%) · trend exit + 15% hard stop · costs 0.25% fee + 0.30% slippage per side · start equity $10,000.\n\n| Metric | Strategy | Buy & hold |\n|---|---|---|\n| Total return | +0.0% | -65.5% |\n| Max drawdown | 0.0% | -91.5% |\n| End equity | $10,000 | $3,447 |\n| Closed trades | 0 (0 buys) | — |\n| Win rate | n/a | — |\n| Time in market | 0% | 100% |\n| Fees paid | $0.00 | — |\n| Slippage (modelled) | $0.00 | — |\n\n## Notes & caveats\n- The backtest is a rules check, not a promise: one fixed strategy, one 90-day window, decisions and fills at the daily close. Past rules performance does not predict future returns.\n- Costs are modelled at 0.25% fee + 0.30% slippage per side. Real long-tail execution can be worse, especially in thin pools — the sizer's liquidity cap exists for that reason.\n- Largest token accounts include exchange, liquidity-pool and custody wallets; concentration figures are an upper bound, not a count of individual holders.\n- A research and risk-planning aid, not investment advice.\n\n## Sources\n- CoinGecko coin profile: https://pro-api.coingecko.com/api/v3/coins/stonk-3?localization=false&tickers=true&market_data=true&community_data=true&developer_data=true&sparkline=false — fetched 2026-12-08T07:12:37.063Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/stonk-3/market_chart?vs_currency=usd&days=90 — fetched 2026-12-08T07:12:37.477Z\n- Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-08T07:12:38.136Z\n- CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/top_holders — fetched 2026-12-08T07:12:52.283Z\n- CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/stonk-3/market_chart?vs_currency=usd&days=90 — fetched 2026-12-08T07:12:37.477Z (disk cache)\n\nData provided by CoinGecko API and Solana mainnet RPC."
+    }
+  ],
+  "failures": []
+}

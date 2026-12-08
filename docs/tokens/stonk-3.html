@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STONK — TailSize trade plan</title><style>
+  :root { --bg:#0b1020; --card:#141a2e; --line:#26304f; --txt:#e8ecf6; --dim:#9aa7c7; --ok:#3ecf8e; --warn:#f5b544; --fail:#f45d6a; --blue:#6ea8fe; }
+  * { box-sizing:border-box; } body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--txt); }
+  main { max-width:1020px; margin:0 auto; padding:28px 20px 48px; } a { color:var(--blue); }
+  h1 { font-size:26px; margin:0 0 6px; } h2 { font-size:19px; margin:26px 0 8px; }
+  .sub { color:var(--dim); font-size:14px; line-height:1.55; }
+  table { width:100%; border-collapse:collapse; margin-top:12px; font-size:14px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+  th { color:var(--dim); font-weight:600; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin-top:16px; line-height:1.65; }
+  .big { font-size:20px; font-weight:800; }
+  .pos { color:var(--ok); } .neg { color:var(--fail); } .mid { color:var(--warn); }
+  .foot { color:var(--dim); font-size:12.5px; margin-top:26px; line-height:1.6; }
+  .tag { font-size:11px; border:1px solid var(--line); border-radius:20px; padding:1px 8px; color:var(--dim); }
+</style></head>
+<body><main>
+<p><a href="../index.html">← back to all plans</a></p>
+<h1>STONK (STONK)</h1>
+<p class="sub">Safety <b>60/100</b> — MIXED PROFILE — material risks flagged below; deeper manual review warranted.<br>
+Price: $0.05232 (24h 7.9%, 30d -28.2%) · Market cap: $39,719,084 · 24h volume: $4,985,727<br>
+90d volatility: 291% annualised · 90d max drawdown: -91.5% · Top-10 accounts hold 21.0% of supply</p>
+
+<h2>Position size — portfolio $10,000, risk 1.00%</h2>
+
+<div class="card"><span class="big">$164.3</span> (1.6% of portfolio) ≈ 3,140 tokens<br>
+Stop $0.03640 (−30.4%) · max loss at stop $50 · binding constraint: <b>volatility rule × haircut</b></div>
+<table><thead><tr><th>Step</th><th>How</th><th>Value</th></tr></thead><tbody><tr><td>Daily volatility</td><td>annualised 290.7% / √365</td><td>15.2%</td></tr>
+<tr><td>Stop distance</td><td>2 × daily volatility, floored at 2%, capped at 60%</td><td>30.4%</td></tr>
+<tr><td>Risk budget</td><td>portfolio $10,000 × 1.00% risk</td><td>$100</td></tr>
+<tr><td>Raw size (volatility rule)</td><td>risk budget / stop distance</td><td>$328.6</td></tr>
+<tr><td>Checklist haircut</td><td>safety 50–69 — half size</td><td>$164.3</td></tr>
+<tr><td>Liquidity cap</td><td>1% of 24h volume $4,985,727 — you should be able to exit inside a day without being the market</td><td>$49,857</td></tr>
+<tr><td>Portfolio cap</td><td>never more than 25% of the portfolio in a single long-tail token</td><td>$2,500</td></tr></tbody></table>
+
+<h2>Backtest — fixed rules, 91 daily closes (2026-09-09 → 2026-12-08)</h2>
+
+<table><thead><tr><th>Metric</th><th>Strategy</th><th>Buy &amp; hold</th></tr></thead><tbody>
+<tr><td>Total return</td><td class="pos"><b>+0.0%</b></td><td class="neg">-65.5%</td></tr>
+<tr><td>Max drawdown</td><td>0.0%</td><td>-91.5%</td></tr>
+<tr><td>End equity (start $10,000)</td><td>$10,000</td><td>$3,447</td></tr>
+<tr><td>Closed trades</td><td>0 (0 buys)</td><td>—</td></tr>
+<tr><td>Win rate</td><td>n/a</td><td>—</td></tr>
+<tr><td>Time in market</td><td>0%</td><td>100%</td></tr>
+<tr><td>Fees paid</td><td>$0.00</td><td>—</td></tr>
+<tr><td>Slippage (modelled)</td><td>$0.00</td><td>—</td></tr>
+</tbody></table>
+
+<svg viewBox="0 0 960 260" width="100%" role="img" aria-label="Equity curve: strategy vs buy and hold" style="background:#0e1428;border:1px solid var(--line);border-radius:10px"><polyline fill="none" stroke="#5c6a8c" stroke-width="2" points="4.0,123.3 14.6,128.1 25.2,47.9 35.7,64.1 46.3,118.0 56.9,119.8 67.5,151.7 78.0,132.3 88.6,103.6 99.2,93.6 109.8,65.1 120.4,26.6 130.9,13.2 141.5,57.6 152.1,42.0 162.7,20.4 173.2,53.2 183.8,71.9 194.4,89.2 205.0,100.0 215.6,72.9 226.1,97.6 236.7,92.4 247.3,105.8 257.9,125.0 268.4,115.0 279.0,136.7 289.6,120.5 300.2,154.6 310.8,163.6 321.3,171.9 331.9,172.8 342.5,167.0 353.1,174.7 363.6,183.6 374.2,191.8 384.8,184.2 395.4,191.3 406.0,195.4 416.5,201.5 427.1,191.0 437.7,179.2 448.3,179.7 458.8,191.0 469.4,189.5 480.0,196.0 490.6,177.4 501.2,181.7 511.7,163.2 522.3,161.8 532.9,179.6 543.5,177.2 554.0,183.0 564.6,186.8 575.2,196.1 585.8,186.5 596.4,180.1 606.9,194.5 617.5,200.6 628.1,222.5 638.7,241.9 649.2,234.5 659.8,236.7 670.4,239.9 681.0,242.2 691.6,240.5 702.1,246.5 712.7,242.0 723.3,243.5 733.9,241.2 744.4,244.2 755.0,246.0 765.6,249.5 776.2,248.7 786.8,247.9 797.3,247.1 807.9,250.2 818.5,251.6 829.1,250.7 839.6,250.3 850.2,250.8 860.8,250.6 871.4,250.4 882.0,246.1 892.5,229.0 903.1,230.1 913.7,246.1 924.3,240.5 934.8,237.8 945.4,238.9 956.0,235.7"/><polyline fill="none" stroke="#6ea8fe" stroke-width="2" points="4.0,163.6 14.6,163.6 25.2,163.6 35.7,163.6 46.3,163.6 56.9,163.6 67.5,163.6 78.0,163.6 88.6,163.6 99.2,163.6 109.8,163.6 120.4,163.6 130.9,163.6 141.5,163.6 152.1,163.6 162.7,163.6 173.2,163.6 183.8,163.6 194.4,163.6 205.0,163.6 215.6,163.6 226.1,163.6 236.7,163.6 247.3,163.6 257.9,163.6 268.4,163.6 279.0,163.6 289.6,163.6 300.2,163.6 310.8,163.6 321.3,163.6 331.9,163.6 342.5,163.6 353.1,163.6 363.6,163.6 374.2,163.6 384.8,163.6 395.4,163.6 406.0,163.6 416.5,163.6 427.1,163.6 437.7,163.6 448.3,163.6 458.8,163.6 469.4,163.6 480.0,163.6 490.6,163.6 501.2,163.6 511.7,163.6 522.3,163.6 532.9,163.6 543.5,163.6 554.0,163.6 564.6,163.6 575.2,163.6 585.8,163.6 596.4,163.6 606.9,163.6 617.5,163.6 628.1,163.6 638.7,163.6 649.2,163.6 659.8,163.6 670.4,163.6 681.0,163.6 691.6,163.6 702.1,163.6 712.7,163.6 723.3,163.6 733.9,163.6 744.4,163.6 755.0,163.6 765.6,163.6 776.2,163.6 786.8,163.6 797.3,163.6 807.9,163.6 818.5,163.6 829.1,163.6 839.6,163.6 850.2,163.6 860.8,163.6 871.4,163.6 882.0,163.6 892.5,163.6 903.1,163.6 913.7,163.6 924.3,163.6 934.8,163.6 945.4,163.6 956.0,163.6"/></svg>
+<p class="sub"><span style="color:var(--blue)">—</span> strategy equity &nbsp; <span style="color:#5c6a8c">—</span> buy &amp; hold, both starting at $10,000 on 2026-09-09. Costs included in the strategy line only.</p>
+<p class="sub">No trades in this window — the rules never fired (see the volatility gate and trend filter in the method note).</p>
+
+<h2>Safety checklist (forked due-diligence engine)</h2>
+<table><thead><tr><th>Check</th><th>Section</th><th>Status</th><th>Detail</th></tr></thead><tbody><tr><td>Market capitalisation</td><td>Market &amp; liquidity</td><td class="neg">FAIL</td><td>&lt; $100M — small-cap, high slippage risk.</td></tr>
+<tr><td>24h volume / market cap</td><td>Market &amp; liquidity</td><td class="pos">PASS</td><td>12.55% daily turnover (pass ≥ 5%, warn ≥ 1%).</td></tr>
+<tr><td>Listed markets (tickers)</td><td>Market &amp; liquidity</td><td class="pos">PASS</td><td>Distinct trading pairs reported by CoinGecko (pass ≥ 50, warn ≥ 10).</td></tr>
+<tr><td>Annualised volatility (90d)</td><td>Price behaviour</td><td class="neg">FAIL</td><td>291% annualised from daily log returns (pass ≤ 80%, warn ≤ 150%).</td></tr>
+<tr><td>Max drawdown (90d)</td><td>Price behaviour</td><td class="neg">FAIL</td><td>-91.5% peak-to-trough in the last 90 days (pass ≥ −30%, warn ≥ −60%).</td></tr>
+<tr><td>30d price change</td><td>Price behaviour</td><td class="">INFO</td><td>-28.2% over 30 days (informational, not scored as good/bad).</td></tr>
+<tr><td>Top-10 accounts share of supply</td><td>Holder concentration</td><td class="pos">PASS</td><td>21.0% of supply sits in the 10 largest token accounts (pass ≤ 35%, warn ≤ 60%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.</td></tr>
+<tr><td>Largest account share</td><td>Holder concentration</td><td class="pos">PASS</td><td>5.9% in the single largest account (pass ≤ 15%, warn ≤ 30%). Largest *accounts* include exchange, LP and custody wallets — an upper bound on holder concentration, not a count of people.</td></tr>
+<tr><td>Mint authority</td><td>Mint &amp; freeze safety</td><td class="pos">PASS</td><td>Renounced — no one can mint new supply.</td></tr>
+<tr><td>Freeze authority</td><td>Mint &amp; freeze safety</td><td class="pos">PASS</td><td>Renounced — holders cannot be frozen out of their tokens.</td></tr>
+<tr><td>CoinGecko watchlist users</td><td>Community interest</td><td class="neg">FAIL</td><td>7,214 users track this token on CoinGecko (pass ≥ 100k, warn ≥ 10k).</td></tr>
+<tr><td>CoinGecko sentiment votes (up)</td><td>Community interest</td><td class="">INFO</td><td>100% of CoinGecko votes are positive (informational — vote counts can be small).</td></tr></tbody></table>
+<div class="card"><b>Sources</b><ul><li>CoinGecko coin profile: https://pro-api.coingecko.com/api/v3/coins/stonk-3?localization=false&amp;tickers=true&amp;market_data=true&amp;community_data=true&amp;developer_data=true&amp;sparkline=false — fetched 2026-12-08T07:12:37.063Z</li>
+<li>CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/stonk-3/market_chart?vs_currency=usd&amp;days=90 — fetched 2026-12-08T07:12:37.477Z</li>
+<li>Solana RPC getAccountInfo (mint): https://api.mainnet-beta.solana.com — fetched 2026-12-08T07:12:38.136Z</li>
+<li>CoinGecko onchain top_holders: https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/top_holders — fetched 2026-12-08T07:12:52.283Z</li>
+<li>CoinGecko market_chart 90d: https://pro-api.coingecko.com/api/v3/coins/stonk-3/market_chart?vs_currency=usd&amp;days=90 — fetched 2026-12-08T07:12:37.477Z (disk cache)</li></ul></div>
+<p class="foot">The backtest is a rules check, not a promise: one fixed strategy, one 90-day window, decisions and fills at the daily close. Costs modelled at 0.25% fee + 0.30% slippage per side; real long-tail execution can be worse. Data provided by <a href="https://www.coingecko.com">CoinGecko</a> API and Solana mainnet RPC. A research and risk-planning aid, not investment advice.</p>
+</main></body></html>

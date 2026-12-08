@@ -1,0 +1,1 @@
+TailSize — position sizing + backtesting for long-tail Solana tokens

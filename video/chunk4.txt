@@ -1,0 +1,1 @@
+USDC shows the risk gates working. Its volatility is near zero, so the trend strategy never trades — zero trades, zero return, while the sizer's portfolio cap binds at two thousand five hundred dollars. The calibration anchors match our other entries exactly: BONK seventy-nine, JUP sixty-six, USDC seventy-six.
