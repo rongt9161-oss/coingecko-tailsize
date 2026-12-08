@@ -1,8 +1,7 @@
 # Superteam Earn submission — Long Tail: Trading & Financial Markets
 
-**Status:** Built + verified locally 2026-12-08. GitHub repo NOT yet
-created, Pages NOT enabled, video NOT yet on YouTube — all done by the
-main session after review. Latest-submit target: 2026-12-14.
+**Status:** Repo live, Pages live + verified, narrated demo video on
+YouTube (unlisted). User directed the expansion 2026-12-08. Latest-submit target: 2026-12-14.
 Listing: https://superteam.fun/earn/listing/long-tail-trading-and-financial-markets-with-coingecko-data/
 Submit via the human account @courageous-maroon-33.
 
@@ -110,17 +109,16 @@ control, not profit — win rate 0% on three closed trades, printed.
 
 ## Links
 - **Live demo:** https://rongt9161-oss.github.io/coingecko-tailsize/
-  (TO FILL after Pages is enabled — hosted demo with five pre-run
-  example plans; live plans run from the local server.)
+  (hosted demo with five pre-run example plans; live plans run from
+  the local server.)
 - **GitHub repo:** https://github.com/rongt9161-oss/coingecko-tailsize
-  (TO FILL after the repo is created and pushed.)
-- **Demo video (≤3 min):** (TO FILL after YouTube upload — local file:
-  `video/tailsize-demo.mp4`, 114 s, 1280×720, currently captioned
-  silent; narration script + TTS chunks in `video/narration-script.md`
-  and `video/chunk*.txt`.)
+- **Demo video (≤3 min):** https://www.youtube.com/watch?v=nyuOnaCK4YU
+  (YouTube, unlisted; narrated, 115 s, 1280×720; BONK sizing →
+  AVA backtest → USDC gate. Narration script in
+  `video/narration-script.md`.)
 - **Today's plans (in repo):**
   https://github.com/rongt9161-oss/coingecko-tailsize/blob/main/reports/2026-12-08/summary.md
-  (TO FILL after push — summary + 5 full plans with trade logs.)
+  (summary + 5 full plans with trade logs.)
 
 ## Tech
 Node.js (standard library only, zero dependencies) · CoinGecko API
